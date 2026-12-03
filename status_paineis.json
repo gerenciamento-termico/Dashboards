@@ -1,5 +1,5 @@
 ﻿{
-    "gerado_em":  "2026-12-03T15:35:47",
+    "gerado_em":  "2026-12-03T15:45:22",
     "intervalo_min":  10,
     "paineis":  [
                     {
@@ -12,7 +12,7 @@
                     },
                     {
                         "arquivo":  "CONTROLE_ENTREGAS_20D.html",
-                        "atualizado_em":  "2026-12-03T15:31:48"
+                        "atualizado_em":  "2026-12-03T15:41:42"
                     },
                     {
                         "arquivo":  "REVERSA_DATALOGGERS.html",
@@ -28,7 +28,7 @@
                     },
                     {
                         "arquivo":  "RASTREIO_CAIXAS_SEM_DATALOGGER.html",
-                        "atualizado_em":  "2026-12-03T15:35:42"
+                        "atualizado_em":  "2026-12-03T15:45:19"
                     },
                     {
                         "arquivo":  "INDICADOR_VTCBOX.html",
@@ -60,7 +60,7 @@
                     },
                     {
                         "arquivo":  "RETIRADA_AEROPORTO.html",
-                        "atualizado_em":  "2026-12-03T15:34:52"
+                        "atualizado_em":  "2026-12-03T15:44:35"
                     }
                 ]
 }

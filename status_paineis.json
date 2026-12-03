@@ -1,5 +1,5 @@
 ﻿{
-    "gerado_em":  "2026-12-03T16:47:07",
+    "gerado_em":  "2026-12-03T18:55:15",
     "intervalo_min":  10,
     "paineis":  [
                     {
@@ -8,27 +8,27 @@
                     },
                     {
                         "arquivo":  "ESTOQUE_DATALOGGERS.html",
-                        "atualizado_em":  "2026-11-25T08:23:52"
+                        "atualizado_em":  "2026-12-03T18:36:57"
                     },
                     {
                         "arquivo":  "CONTROLE_ENTREGAS_20D.html",
-                        "atualizado_em":  "2026-12-03T16:41:47"
+                        "atualizado_em":  "2026-12-03T18:37:29"
                     },
                     {
                         "arquivo":  "REVERSA_DATALOGGERS.html",
-                        "atualizado_em":  "2026-10-27T09:26:30"
+                        "atualizado_em":  "2026-12-03T18:41:15"
                     },
                     {
                         "arquivo":  "REVERSA_FORTEX.html",
-                        "atualizado_em":  "2026-11-25T08:24:45"
+                        "atualizado_em":  "2026-12-03T18:41:53"
                     },
                     {
                         "arquivo":  "GESTAO_DISPOSITIVOS.html",
-                        "atualizado_em":  "2026-11-25T08:25:27"
+                        "atualizado_em":  "2026-12-03T18:54:51"
                     },
                     {
                         "arquivo":  "RASTREIO_CAIXAS_SEM_DATALOGGER.html",
-                        "atualizado_em":  "2026-12-03T16:47:04"
+                        "atualizado_em":  "2026-12-03T18:55:12"
                     },
                     {
                         "arquivo":  "INDICADOR_VTCBOX.html",
@@ -60,7 +60,7 @@
                     },
                     {
                         "arquivo":  "RETIRADA_AEROPORTO.html",
-                        "atualizado_em":  "2026-12-03T16:46:22"
+                        "atualizado_em":  "2026-12-03T18:54:39"
                     }
                 ]
 }

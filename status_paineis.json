@@ -1,5 +1,5 @@
 ﻿{
-    "gerado_em":  "2026-12-04T14:40:05",
+    "gerado_em":  "2026-12-04T18:03:58",
     "intervalo_min":  10,
     "paineis":  [
                     {
@@ -8,27 +8,27 @@
                     },
                     {
                         "arquivo":  "ESTOQUE_DATALOGGERS.html",
-                        "atualizado_em":  "2026-12-04T13:53:58"
+                        "atualizado_em":  "2026-12-04T17:51:33"
                     },
                     {
                         "arquivo":  "CONTROLE_ENTREGAS_20D.html",
-                        "atualizado_em":  "2026-12-04T14:21:49"
+                        "atualizado_em":  "2026-12-04T17:56:20"
                     },
                     {
                         "arquivo":  "REVERSA_DATALOGGERS.html",
-                        "atualizado_em":  "2026-12-03T18:41:15"
+                        "atualizado_em":  "2026-12-04T17:55:46"
                     },
                     {
                         "arquivo":  "REVERSA_FORTEX.html",
-                        "atualizado_em":  "2026-12-04T13:57:40"
+                        "atualizado_em":  "2026-12-04T17:56:51"
                     },
                     {
                         "arquivo":  "GESTAO_DISPOSITIVOS.html",
-                        "atualizado_em":  "2026-12-04T13:24:30"
+                        "atualizado_em":  "2026-12-04T18:01:34"
                     },
                     {
                         "arquivo":  "RASTREIO_CAIXAS_SEM_DATALOGGER.html",
-                        "atualizado_em":  "2026-12-04T14:40:03"
+                        "atualizado_em":  "2026-12-04T18:03:56"
                     },
                     {
                         "arquivo":  "INDICADOR_VTCBOX.html",
@@ -52,15 +52,15 @@
                     },
                     {
                         "arquivo":  "ENTREGAS_VS_SINCRONISMO.html",
-                        "atualizado_em":  "2026-11-21T12:01:06"
+                        "atualizado_em":  "2026-12-04T18:00:58"
                     },
                     {
                         "arquivo":  "SINCRONISMO_48H.html",
-                        "atualizado_em":  "2026-11-21T12:01:12"
+                        "atualizado_em":  "2026-12-04T18:01:05"
                     },
                     {
                         "arquivo":  "RETIRADA_AEROPORTO.html",
-                        "atualizado_em":  "2026-12-04T14:34:42"
+                        "atualizado_em":  "2026-12-04T18:03:36"
                     }
                 ]
 }

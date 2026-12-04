@@ -1,5 +1,5 @@
 ﻿{
-    "gerado_em":  "2026-12-04T13:49:34",
+    "gerado_em":  "2026-12-04T14:16:03",
     "intervalo_min":  10,
     "paineis":  [
                     {
@@ -8,11 +8,11 @@
                     },
                     {
                         "arquivo":  "ESTOQUE_DATALOGGERS.html",
-                        "atualizado_em":  "2026-12-04T13:26:56"
+                        "atualizado_em":  "2026-12-04T13:53:58"
                     },
                     {
                         "arquivo":  "CONTROLE_ENTREGAS_20D.html",
-                        "atualizado_em":  "2026-12-04T13:27:20"
+                        "atualizado_em":  "2026-12-04T13:54:25"
                     },
                     {
                         "arquivo":  "REVERSA_DATALOGGERS.html",
@@ -20,7 +20,7 @@
                     },
                     {
                         "arquivo":  "REVERSA_FORTEX.html",
-                        "atualizado_em":  "2026-12-04T13:31:25"
+                        "atualizado_em":  "2026-12-04T13:57:40"
                     },
                     {
                         "arquivo":  "GESTAO_DISPOSITIVOS.html",
@@ -28,7 +28,7 @@
                     },
                     {
                         "arquivo":  "RASTREIO_CAIXAS_SEM_DATALOGGER.html",
-                        "atualizado_em":  "2026-12-04T13:49:32"
+                        "atualizado_em":  "2026-12-04T14:16:01"
                     },
                     {
                         "arquivo":  "INDICADOR_VTCBOX.html",
@@ -60,7 +60,7 @@
                     },
                     {
                         "arquivo":  "RETIRADA_AEROPORTO.html",
-                        "atualizado_em":  "2026-12-04T13:44:13"
+                        "atualizado_em":  "2026-12-04T14:10:39"
                     }
                 ]
 }

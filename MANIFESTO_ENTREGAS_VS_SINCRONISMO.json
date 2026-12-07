@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T15:17:05",
+  "gerado_em": "2026-12-07T15:31:14",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,7 +27,7 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 392,
+    "pendentes_janela": 391,
     "cobranca_gru_janela": 58,
     "sem_embarque_efetiva": 606,
     "com_embarque_efetiva": 7136,
@@ -49,7 +49,7 @@
       "FLN - TGEX TRANSPORTES E LOCACAO DE VEIC": 13,
       "POA - GMB TRANSPORTES E LOGISTICA ME": 6,
       "VDC - MASPEX CARGO": 5,
-      "SLZ - REIS CAVALCANTE EXPRESSO": 5
+      "BEL - MH FROTA TRANSPORTE": 5
     },
     "top10_ufs_pendencias": {
       "SP": 104,
@@ -440,12 +440,12 @@
       "dia_full": "07/12/2026",
       "pedidos": 32,
       "loggers": 305,
-      "sincronizados": 199,
-      "pendentes": 104,
+      "sincronizados": 200,
+      "pendentes": 103,
       "sem_embarque": 60,
       "cobranca_gru": 2,
       "pedidos_pendentes": 11,
-      "pct": 34.1,
+      "pct": 33.8,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,

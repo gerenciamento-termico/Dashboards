@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T09:23:10",
+  "gerado_em": "2026-12-07T09:36:28",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,25 +19,25 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 7496,
-    "pedidos_janela": 844,
-    "loggers_ares_janela": 7321,
-    "loggers_ares_antes_dedup": 7367,
+    "pares_janela": 7498,
+    "pedidos_janela": 846,
+    "loggers_ares_janela": 7323,
+    "loggers_ares_antes_dedup": 7369,
     "dedup_dia_logger": 46,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
     "pendentes_janela": 263,
     "cobranca_gru_janela": 50,
-    "sem_embarque_efetiva": 589,
+    "sem_embarque_efetiva": 591,
     "com_embarque_efetiva": 6778,
     "loggers_sem_lastsync": 74,
-    "nao_avaliados": 589,
-    "pedidos_com_agente": 7465,
+    "nao_avaliados": 591,
+    "pedidos_com_agente": 7467,
     "dtbtransporte": {
-      "consultados": 844,
-      "mapeados": 835,
-      "linhas": 895
+      "consultados": 846,
+      "mapeados": 837,
+      "linhas": 897
     },
     "top10_agentes_pendencias": {
       "FOR - NT TRANSPORTE LTDA": 45,
@@ -385,7 +385,7 @@
       "loggers": 301,
       "sincronizados": 218,
       "pendentes": 83,
-      "sem_embarque": 55,
+      "sem_embarque": 56,
       "cobranca_gru": 0,
       "pedidos_pendentes": 23,
       "pct": 27.6,
@@ -404,7 +404,7 @@
       "loggers": 49,
       "sincronizados": 38,
       "pendentes": 10,
-      "sem_embarque": 0,
+      "sem_embarque": 1,
       "cobranca_gru": 1,
       "pedidos_pendentes": 9,
       "pct": 20.4,

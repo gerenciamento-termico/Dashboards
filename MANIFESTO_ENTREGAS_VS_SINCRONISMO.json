@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T17:12:15",
+  "gerado_em": "2026-12-07T17:27:23",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,12 +27,12 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 430,
+    "pendentes_janela": 487,
     "cobranca_gru_janela": 57,
-    "sem_embarque_efetiva": 747,
-    "com_embarque_efetiva": 7231,
+    "sem_embarque_efetiva": 632,
+    "com_embarque_efetiva": 7346,
     "loggers_sem_lastsync": 80,
-    "nao_avaliados": 747,
+    "nao_avaliados": 632,
     "pedidos_com_agente": 8118,
     "dtbtransporte": {
       "consultados": 898,
@@ -40,8 +40,8 @@
       "linhas": 963
     },
     "top10_agentes_pendencias": {
+      "FOR - NT TRANSPORTE LTDA": 130,
       "VTCLOG - GRU": 127,
-      "FOR - NT TRANSPORTE LTDA": 73,
       "SSA - LUTY LOG": 62,
       "MCP - A A CARVALHO ROCHA ME": 38,
       "VTCLOG - REC": 28,
@@ -52,8 +52,8 @@
       "BEL - MH FROTA TRANSPORTE": 5
     },
     "top10_ufs_pendencias": {
+      "CE": 130,
       "SP": 104,
-      "CE": 73,
       "BA": 68,
       "AP": 38,
       "PE": 28,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 7183,
+      "n_sem_primeiro_sync": 7298,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -381,39 +381,39 @@
       "dia_iso": "2026-12-04",
       "dia": "04/12",
       "dia_full": "04/12/2026",
-      "pedidos": 77,
-      "loggers": 349,
-      "sincronizados": 235,
-      "pendentes": 114,
-      "sem_embarque": 106,
+      "pedidos": 78,
+      "loggers": 400,
+      "sincronizados": 274,
+      "pendentes": 126,
+      "sem_embarque": 55,
       "cobranca_gru": 0,
-      "pedidos_pendentes": 19,
-      "pct": 32.7,
+      "pedidos_pendentes": 20,
+      "pct": 31.5,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 349
+      "n_sem_primeiro_sync": 400
     },
     {
       "dia_iso": "2026-12-05",
       "dia": "05/12",
       "dia_full": "05/12/2026",
-      "pedidos": 23,
-      "loggers": 81,
-      "sincronizados": 50,
-      "pendentes": 30,
-      "sem_embarque": 64,
+      "pedidos": 24,
+      "loggers": 145,
+      "sincronizados": 69,
+      "pendentes": 75,
+      "sem_embarque": 0,
       "cobranca_gru": 1,
-      "pedidos_pendentes": 1,
-      "pct": 37.0,
+      "pedidos_pendentes": 2,
+      "pct": 51.7,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 81
+      "n_sem_primeiro_sync": 145
     },
     {
       "dia_iso": "2026-12-06",

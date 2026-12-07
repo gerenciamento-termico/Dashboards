@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T12:50:07",
+  "gerado_em": "2026-12-07T13:05:01",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,10 +19,10 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 7858,
-    "pedidos_janela": 868,
-    "loggers_ares_janela": 7647,
-    "loggers_ares_antes_dedup": 7696,
+    "pares_janela": 7881,
+    "pedidos_janela": 869,
+    "loggers_ares_janela": 7670,
+    "loggers_ares_antes_dedup": 7719,
     "dedup_dia_logger": 49,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
@@ -30,14 +30,14 @@
     "pendentes_janela": 397,
     "cobranca_gru_janela": 58,
     "sem_embarque_efetiva": 689,
-    "com_embarque_efetiva": 7007,
+    "com_embarque_efetiva": 7030,
     "loggers_sem_lastsync": 87,
     "nao_avaliados": 689,
-    "pedidos_com_agente": 7834,
+    "pedidos_com_agente": 7857,
     "dtbtransporte": {
-      "consultados": 868,
-      "mapeados": 866,
-      "linhas": 928
+      "consultados": 869,
+      "mapeados": 867,
+      "linhas": 929
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 152,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 6959,
+      "n_sem_primeiro_sync": 6982,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-07",
       "dia": "07/12",
       "dia_full": "07/12/2026",
-      "pedidos": 24,
-      "loggers": 225,
-      "sincronizados": 78,
+      "pedidos": 25,
+      "loggers": 248,
+      "sincronizados": 101,
       "pendentes": 147,
       "sem_embarque": 100,
       "cobranca_gru": 0,
       "pedidos_pendentes": 14,
-      "pct": 65.3,
+      "pct": 59.3,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 225
+      "n_sem_primeiro_sync": 248
     }
   ],
   "erros_validacao": {},

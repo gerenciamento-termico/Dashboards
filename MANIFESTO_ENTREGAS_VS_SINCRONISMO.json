@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T19:42:02",
+  "gerado_em": "2026-12-07T19:54:32",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,12 +27,12 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 606,
+    "pendentes_janela": 607,
     "cobranca_gru_janela": 57,
-    "sem_embarque_efetiva": 599,
-    "com_embarque_efetiva": 7513,
+    "sem_embarque_efetiva": 598,
+    "com_embarque_efetiva": 7514,
     "loggers_sem_lastsync": 80,
-    "nao_avaliados": 599,
+    "nao_avaliados": 598,
     "pedidos_com_agente": 8252,
     "dtbtransporte": {
       "consultados": 909,
@@ -41,7 +41,7 @@
     },
     "top10_agentes_pendencias": {
       "FOR - NT TRANSPORTE LTDA": 130,
-      "VTCLOG - GRU": 128,
+      "VTCLOG - GRU": 129,
       "SSA - LUTY LOG": 120,
       "BEL - MH FROTA TRANSPORTE": 59,
       "MCP - A A CARVALHO ROCHA ME": 38,
@@ -54,7 +54,7 @@
     "top10_ufs_pendencias": {
       "CE": 130,
       "BA": 126,
-      "SP": 105,
+      "SP": 106,
       "PA": 61,
       "AP": 38,
       "PE": 28,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 7465,
+      "n_sem_primeiro_sync": 7466,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -439,19 +439,19 @@
       "dia": "07/12",
       "dia_full": "07/12/2026",
       "pedidos": 48,
-      "loggers": 386,
+      "loggers": 387,
       "sincronizados": 218,
-      "pendentes": 166,
-      "sem_embarque": 61,
+      "pendentes": 167,
+      "sem_embarque": 60,
       "cobranca_gru": 2,
       "pedidos_pendentes": 18,
-      "pct": 43.0,
+      "pct": 43.2,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 386
+      "n_sem_primeiro_sync": 387
     }
   ],
   "erros_validacao": {},

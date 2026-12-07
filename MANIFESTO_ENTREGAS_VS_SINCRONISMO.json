@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T13:19:01",
+  "gerado_em": "2026-12-07T13:35:20",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,7 +27,7 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 380,
+    "pendentes_janela": 318,
     "cobranca_gru_janela": 58,
     "sem_embarque_efetiva": 689,
     "com_embarque_efetiva": 7030,
@@ -40,7 +40,7 @@
       "linhas": 929
     },
     "top10_agentes_pendencias": {
-      "VTCLOG - GRU": 152,
+      "VTCLOG - GRU": 90,
       "FOR - NT TRANSPORTE LTDA": 44,
       "MCP - A A CARVALHO ROCHA ME": 38,
       "VTCLOG - REC": 28,
@@ -52,13 +52,13 @@
       "VIX - SOULOG EXPRESS": 5
     },
     "top10_ufs_pendencias": {
-      "MG": 80,
       "SP": 66,
       "CE": 44,
       "AP": 38,
       "PE": 28,
       "BA": 27,
       "RJ": 20,
+      "MG": 18,
       "SC": 13,
       "PR": 8,
       "RS": 8
@@ -440,12 +440,12 @@
       "dia_full": "07/12/2026",
       "pedidos": 25,
       "loggers": 248,
-      "sincronizados": 117,
-      "pendentes": 131,
+      "sincronizados": 179,
+      "pendentes": 69,
       "sem_embarque": 100,
       "cobranca_gru": 0,
       "pedidos_pendentes": 13,
-      "pct": 52.8,
+      "pct": 27.8,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,

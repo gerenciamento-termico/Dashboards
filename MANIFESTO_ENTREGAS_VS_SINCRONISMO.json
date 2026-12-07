@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T12:36:35",
+  "gerado_em": "2026-12-07T12:50:07",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,12 +27,12 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 381,
+    "pendentes_janela": 397,
     "cobranca_gru_janela": 58,
-    "sem_embarque_efetiva": 705,
-    "com_embarque_efetiva": 6991,
+    "sem_embarque_efetiva": 689,
+    "com_embarque_efetiva": 7007,
     "loggers_sem_lastsync": 87,
-    "nao_avaliados": 705,
+    "nao_avaliados": 689,
     "pedidos_com_agente": 7834,
     "dtbtransporte": {
       "consultados": 868,
@@ -46,13 +46,13 @@
       "VTCLOG - REC": 28,
       "SSA - LUTY LOG": 23,
       "VTCLOG RIO GALEAO": 18,
+      "VTCLOG CNF - CONTAGEM": 18,
       "FLN - TGEX TRANSPORTES E LOCACAO DE VEIC": 13,
       "POA - GMB TRANSPORTES E LOGISTICA ME": 6,
-      "CGB - JR TRANSPORTES": 5,
-      "VIX - SOULOG EXPRESS": 5
+      "CGB - JR TRANSPORTES": 5
     },
     "top10_ufs_pendencias": {
-      "MG": 80,
+      "MG": 96,
       "SP": 66,
       "CE": 45,
       "AP": 38,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 6943,
+      "n_sem_primeiro_sync": 6959,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-07",
       "dia": "07/12",
       "dia_full": "07/12/2026",
-      "pedidos": 23,
-      "loggers": 209,
+      "pedidos": 24,
+      "loggers": 225,
       "sincronizados": 78,
-      "pendentes": 131,
-      "sem_embarque": 116,
+      "pendentes": 147,
+      "sem_embarque": 100,
       "cobranca_gru": 0,
-      "pedidos_pendentes": 13,
-      "pct": 62.7,
+      "pedidos_pendentes": 14,
+      "pct": 65.3,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 209
+      "n_sem_primeiro_sync": 225
     }
   ],
   "erros_validacao": {},

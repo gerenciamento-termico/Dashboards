@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T13:51:10",
+  "gerado_em": "2026-12-07T14:04:44",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -29,10 +29,10 @@
     "ocultos_ausentes": 227,
     "pendentes_janela": 353,
     "cobranca_gru_janela": 59,
-    "sem_embarque_efetiva": 650,
-    "com_embarque_efetiva": 7083,
+    "sem_embarque_efetiva": 649,
+    "com_embarque_efetiva": 7084,
     "loggers_sem_lastsync": 87,
-    "nao_avaliados": 650,
+    "nao_avaliados": 649,
     "pedidos_com_agente": 7871,
     "dtbtransporte": {
       "consultados": 872,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 7035,
+      "n_sem_primeiro_sync": 7036,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-07",
       "dia": "07/12",
       "dia_full": "07/12/2026",
-      "pedidos": 27,
-      "loggers": 301,
-      "sincronizados": 195,
+      "pedidos": 28,
+      "loggers": 302,
+      "sincronizados": 196,
       "pendentes": 104,
-      "sem_embarque": 61,
+      "sem_embarque": 60,
       "cobranca_gru": 2,
       "pedidos_pendentes": 11,
-      "pct": 34.6,
+      "pct": 34.4,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 301
+      "n_sem_primeiro_sync": 302
     }
   ],
   "erros_validacao": {},

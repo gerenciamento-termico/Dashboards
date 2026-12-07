@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T08:10:32",
+  "gerado_em": "2026-12-07T08:29:35",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,25 +19,25 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 7490,
-    "pedidos_janela": 838,
-    "loggers_ares_janela": 7316,
-    "loggers_ares_antes_dedup": 7361,
+    "pares_janela": 7492,
+    "pedidos_janela": 840,
+    "loggers_ares_janela": 7318,
+    "loggers_ares_antes_dedup": 7363,
     "dedup_dia_logger": 45,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 262,
+    "pendentes_janela": 264,
     "cobranca_gru_janela": 49,
-    "sem_embarque_efetiva": 590,
-    "com_embarque_efetiva": 6771,
+    "sem_embarque_efetiva": 589,
+    "com_embarque_efetiva": 6774,
     "loggers_sem_lastsync": 74,
-    "nao_avaliados": 590,
-    "pedidos_com_agente": 7459,
+    "nao_avaliados": 589,
+    "pedidos_com_agente": 7461,
     "dtbtransporte": {
-      "consultados": 838,
-      "mapeados": 829,
-      "linhas": 889
+      "consultados": 840,
+      "mapeados": 831,
+      "linhas": 891
     },
     "top10_agentes_pendencias": {
       "FOR - NT TRANSPORTE LTDA": 46,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 6727,
+      "n_sem_primeiro_sync": 6730,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -381,20 +381,20 @@
       "dia_iso": "2026-12-04",
       "dia": "04/12",
       "dia_full": "04/12/2026",
-      "pedidos": 66,
-      "loggers": 296,
-      "sincronizados": 215,
-      "pendentes": 81,
-      "sem_embarque": 56,
+      "pedidos": 69,
+      "loggers": 299,
+      "sincronizados": 216,
+      "pendentes": 83,
+      "sem_embarque": 55,
       "cobranca_gru": 0,
-      "pedidos_pendentes": 20,
-      "pct": 27.4,
+      "pedidos_pendentes": 22,
+      "pct": 27.8,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 296
+      "n_sem_primeiro_sync": 299
     },
     {
       "dia_iso": "2026-12-05",

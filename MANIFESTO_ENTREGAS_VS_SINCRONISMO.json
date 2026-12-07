@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T14:47:37",
+  "gerado_em": "2026-12-07T15:02:04",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,25 +19,25 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 7903,
-    "pedidos_janela": 880,
+    "pares_janela": 7905,
+    "pedidos_janela": 882,
     "loggers_ares_janela": 7692,
     "loggers_ares_antes_dedup": 7741,
     "dedup_dia_logger": 49,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 394,
+    "pendentes_janela": 392,
     "cobranca_gru_janela": 58,
     "sem_embarque_efetiva": 606,
     "com_embarque_efetiva": 7135,
-    "loggers_sem_lastsync": 82,
+    "loggers_sem_lastsync": 79,
     "nao_avaliados": 606,
-    "pedidos_com_agente": 7879,
+    "pedidos_com_agente": 7881,
     "dtbtransporte": {
-      "consultados": 880,
-      "mapeados": 878,
-      "linhas": 941
+      "consultados": 882,
+      "mapeados": 880,
+      "linhas": 943
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 125,
@@ -49,7 +49,7 @@
       "FLN - TGEX TRANSPORTES E LOCACAO DE VEIC": 13,
       "POA - GMB TRANSPORTES E LOGISTICA ME": 6,
       "VDC - MASPEX CARGO": 5,
-      "CGB - JR TRANSPORTES": 5
+      "SLZ - REIS CAVALCANTE EXPRESSO": 5
     },
     "top10_ufs_pendencias": {
       "SP": 104,
@@ -402,12 +402,12 @@
       "dia_full": "05/12/2026",
       "pedidos": 22,
       "loggers": 51,
-      "sincronizados": 38,
-      "pendentes": 12,
+      "sincronizados": 40,
+      "pendentes": 10,
       "sem_embarque": 0,
       "cobranca_gru": 1,
-      "pedidos_pendentes": 11,
-      "pct": 23.5,
+      "pedidos_pendentes": 10,
+      "pct": 19.6,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,

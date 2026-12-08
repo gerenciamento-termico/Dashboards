@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T16:39:13",
+  "gerado_em": "2026-12-08T16:58:41",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,29 +19,29 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 8204,
-    "pedidos_janela": 866,
-    "loggers_ares_janela": 8017,
-    "loggers_ares_antes_dedup": 8062,
+    "pares_janela": 8221,
+    "pedidos_janela": 871,
+    "loggers_ares_janela": 8034,
+    "loggers_ares_antes_dedup": 8079,
     "dedup_dia_logger": 45,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 496,
+    "pendentes_janela": 509,
     "cobranca_gru_janela": 51,
-    "sem_embarque_efetiva": 595,
-    "com_embarque_efetiva": 7467,
+    "sem_embarque_efetiva": 527,
+    "com_embarque_efetiva": 7552,
     "loggers_sem_lastsync": 79,
-    "nao_avaliados": 595,
-    "pedidos_com_agente": 8180,
+    "nao_avaliados": 527,
+    "pedidos_com_agente": 8197,
     "dtbtransporte": {
-      "consultados": 866,
-      "mapeados": 864,
-      "linhas": 932
+      "consultados": 871,
+      "mapeados": 869,
+      "linhas": 937
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 128,
-      "FOR - NT TRANSPORTE LTDA": 67,
+      "FOR - NT TRANSPORTE LTDA": 79,
       "BEL - MH FROTA TRANSPORTE": 59,
       "SSA - LUTY LOG": 45,
       "MCP - A A CARVALHO ROCHA ME": 38,
@@ -53,7 +53,7 @@
     },
     "top10_ufs_pendencias": {
       "SP": 106,
-      "CE": 67,
+      "CE": 80,
       "PA": 61,
       "BA": 48,
       "AP": 38,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 7423,
+      "n_sem_primeiro_sync": 7508,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-08",
       "dia": "08/12",
       "dia_full": "08/12/2026",
-      "pedidos": 30,
-      "loggers": 122,
-      "sincronizados": 83,
-      "pendentes": 39,
-      "sem_embarque": 68,
+      "pedidos": 41,
+      "loggers": 207,
+      "sincronizados": 155,
+      "pendentes": 52,
+      "sem_embarque": 0,
       "cobranca_gru": 0,
-      "pedidos_pendentes": 10,
-      "pct": 32.0,
+      "pedidos_pendentes": 14,
+      "pct": 25.1,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 122
+      "n_sem_primeiro_sync": 207
     }
   ],
   "erros_validacao": {},

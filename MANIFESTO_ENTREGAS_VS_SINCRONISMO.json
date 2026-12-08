@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T15:05:12",
+  "gerado_em": "2026-12-08T15:21:09",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,25 +19,25 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 8084,
-    "pedidos_janela": 850,
-    "loggers_ares_janela": 7897,
-    "loggers_ares_antes_dedup": 7942,
+    "pares_janela": 8091,
+    "pedidos_janela": 852,
+    "loggers_ares_janela": 7904,
+    "loggers_ares_antes_dedup": 7949,
     "dedup_dia_logger": 45,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 512,
+    "pendentes_janela": 520,
     "cobranca_gru_janela": 51,
-    "sem_embarque_efetiva": 528,
-    "com_embarque_efetiva": 7414,
+    "sem_embarque_efetiva": 527,
+    "com_embarque_efetiva": 7422,
     "loggers_sem_lastsync": 79,
-    "nao_avaliados": 528,
-    "pedidos_com_agente": 8060,
+    "nao_avaliados": 527,
+    "pedidos_com_agente": 8067,
     "dtbtransporte": {
-      "consultados": 850,
-      "mapeados": 848,
-      "linhas": 916
+      "consultados": 852,
+      "mapeados": 850,
+      "linhas": 918
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 128,
@@ -49,7 +49,7 @@
       "VTCLOG - REC": 27,
       "AJU - CASSIMIRO TRANSPORTES": 27,
       "PMW - MK BILLIG TRANSPORTES E LOGISTICA EI": 23,
-      "VTCLOG RIO GALEAO": 11
+      "VTCLOG RIO GALEAO": 12
     },
     "top10_ufs_pendencias": {
       "SP": 106,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 7370,
+      "n_sem_primeiro_sync": 7378,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-08",
       "dia": "08/12",
       "dia_full": "08/12/2026",
-      "pedidos": 19,
-      "loggers": 69,
+      "pedidos": 22,
+      "loggers": 77,
       "sincronizados": 42,
-      "pendentes": 27,
-      "sem_embarque": 1,
+      "pendentes": 35,
+      "sem_embarque": 0,
       "cobranca_gru": 0,
-      "pedidos_pendentes": 5,
-      "pct": 39.1,
+      "pedidos_pendentes": 8,
+      "pct": 45.5,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 69
+      "n_sem_primeiro_sync": 77
     }
   ],
   "erros_validacao": {},

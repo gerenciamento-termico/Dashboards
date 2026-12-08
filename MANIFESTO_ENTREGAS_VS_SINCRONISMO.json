@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T21:48:06",
+  "gerado_em": "2026-12-07T22:00:40",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,25 +19,25 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 8279,
-    "pedidos_janela": 910,
-    "loggers_ares_janela": 8066,
-    "loggers_ares_antes_dedup": 8115,
+    "pares_janela": 8297,
+    "pedidos_janela": 911,
+    "loggers_ares_janela": 8084,
+    "loggers_ares_antes_dedup": 8133,
     "dedup_dia_logger": 49,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 527,
-    "cobranca_gru_janela": 56,
+    "pendentes_janela": 528,
+    "cobranca_gru_janela": 55,
     "sem_embarque_efetiva": 600,
-    "com_embarque_efetiva": 7515,
+    "com_embarque_efetiva": 7533,
     "loggers_sem_lastsync": 80,
     "nao_avaliados": 600,
-    "pedidos_com_agente": 8255,
+    "pedidos_com_agente": 8273,
     "dtbtransporte": {
-      "consultados": 910,
-      "mapeados": 908,
-      "linhas": 978
+      "consultados": 911,
+      "mapeados": 909,
+      "linhas": 979
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 130,
@@ -48,8 +48,8 @@
       "VTCLOG - REC": 28,
       "THE - AERONEIVA EXPRESS": 27,
       "FLN - TGEX TRANSPORTES E LOCACAO DE VEIC": 13,
-      "POA - GMB TRANSPORTES E LOGISTICA ME": 8,
-      "VTCLOG RIO GALEAO": 8
+      "VTCLOG RIO GALEAO": 9,
+      "POA - GMB TRANSPORTES E LOGISTICA ME": 8
     },
     "top10_ufs_pendencias": {
       "CE": 130,
@@ -61,12 +61,12 @@
       "PI": 27,
       "MG": 17,
       "SC": 13,
-      "PR": 10
+      "RJ": 11
     },
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 7467,
+      "n_sem_primeiro_sync": 7485,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-07",
       "dia": "07/12",
       "dia_full": "07/12/2026",
-      "pedidos": 49,
-      "loggers": 388,
-      "sincronizados": 218,
-      "pendentes": 168,
+      "pedidos": 50,
+      "loggers": 406,
+      "sincronizados": 236,
+      "pendentes": 169,
       "sem_embarque": 62,
-      "cobranca_gru": 2,
-      "pedidos_pendentes": 19,
-      "pct": 43.3,
+      "cobranca_gru": 1,
+      "pedidos_pendentes": 20,
+      "pct": 41.6,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 388
+      "n_sem_primeiro_sync": 406
     }
   ],
   "erros_validacao": {},

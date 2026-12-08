@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T22:49:50",
+  "gerado_em": "2026-12-07T23:01:37",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,12 +27,12 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 528,
+    "pendentes_janela": 530,
     "cobranca_gru_janela": 55,
-    "sem_embarque_efetiva": 602,
-    "com_embarque_efetiva": 7533,
+    "sem_embarque_efetiva": 600,
+    "com_embarque_efetiva": 7535,
     "loggers_sem_lastsync": 80,
-    "nao_avaliados": 602,
+    "nao_avaliados": 600,
     "pedidos_com_agente": 8276,
     "dtbtransporte": {
       "consultados": 914,
@@ -61,12 +61,12 @@
       "PI": 27,
       "MG": 17,
       "SC": 13,
-      "RJ": 11
+      "PR": 12
     },
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 7485,
+      "n_sem_primeiro_sync": 7487,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-07",
       "dia": "07/12",
       "dia_full": "07/12/2026",
-      "pedidos": 50,
-      "loggers": 406,
+      "pedidos": 52,
+      "loggers": 408,
       "sincronizados": 236,
-      "pendentes": 169,
-      "sem_embarque": 64,
+      "pendentes": 171,
+      "sem_embarque": 62,
       "cobranca_gru": 1,
-      "pedidos_pendentes": 20,
-      "pct": 41.6,
+      "pedidos_pendentes": 22,
+      "pct": 41.9,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 406
+      "n_sem_primeiro_sync": 408
     }
   ],
   "erros_validacao": {},

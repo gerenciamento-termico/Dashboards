@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T13:04:30",
+  "gerado_em": "2026-12-08T13:21:46",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,8 +27,8 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 512,
-    "cobranca_gru_janela": 52,
+    "pendentes_janela": 511,
+    "cobranca_gru_janela": 53,
     "sem_embarque_efetiva": 527,
     "com_embarque_efetiva": 7406,
     "loggers_sem_lastsync": 78,
@@ -40,7 +40,7 @@
       "linhas": 906
     },
     "top10_agentes_pendencias": {
-      "VTCLOG - GRU": 129,
+      "VTCLOG - GRU": 128,
       "FOR - NT TRANSPORTE LTDA": 79,
       "BEL - MH FROTA TRANSPORTE": 59,
       "SSA - LUTY LOG": 45,
@@ -52,7 +52,7 @@
       "VTCLOG RIO GALEAO": 11
     },
     "top10_ufs_pendencias": {
-      "SP": 107,
+      "SP": 106,
       "CE": 79,
       "PA": 61,
       "BA": 48,
@@ -327,11 +327,11 @@
       "pedidos": 72,
       "loggers": 551,
       "sincronizados": 531,
-      "pendentes": 18,
+      "pendentes": 17,
       "sem_embarque": 113,
-      "cobranca_gru": 2,
-      "pedidos_pendentes": 8,
-      "pct": 3.3,
+      "cobranca_gru": 3,
+      "pedidos_pendentes": 7,
+      "pct": 3.1,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,

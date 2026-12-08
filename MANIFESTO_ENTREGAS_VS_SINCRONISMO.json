@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T07:40:06",
+  "gerado_em": "2026-12-08T07:53:04",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,12 +27,12 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 528,
+    "pendentes_janela": 558,
     "cobranca_gru_janela": 52,
-    "sem_embarque_efetiva": 626,
-    "com_embarque_efetiva": 7244,
+    "sem_embarque_efetiva": 550,
+    "com_embarque_efetiva": 7320,
     "loggers_sem_lastsync": 80,
-    "nao_avaliados": 626,
+    "nao_avaliados": 550,
     "pedidos_com_agente": 7987,
     "dtbtransporte": {
       "consultados": 827,
@@ -42,31 +42,31 @@
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 130,
       "FOR - NT TRANSPORTE LTDA": 130,
+      "SSA - LUTY LOG": 76,
       "BEL - MH FROTA TRANSPORTE": 59,
       "MCP - A A CARVALHO ROCHA ME": 38,
-      "SSA - LUTY LOG": 38,
       "VTCLOG - REC": 28,
       "THE - AERONEIVA EXPRESS": 27,
       "VTCLOG RIO GALEAO": 16,
-      "FLN - TGEX TRANSPORTES E LOCACAO DE VEIC": 11,
-      "POA - GMB TRANSPORTES E LOGISTICA ME": 8
+      "POA - GMB TRANSPORTES E LOGISTICA ME": 9,
+      "LDB - ND CARGAS LTDA": 5
     },
     "top10_ufs_pendencias": {
       "CE": 130,
       "SP": 107,
+      "BA": 79,
       "PA": 61,
-      "BA": 41,
       "AP": 38,
       "PE": 28,
       "PI": 27,
       "RJ": 18,
       "MG": 17,
-      "PR": 11
+      "RS": 11
     },
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 7200,
+      "n_sem_primeiro_sync": 7276,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -419,20 +419,20 @@
       "dia_iso": "2026-12-07",
       "dia": "07/12",
       "dia_full": "07/12/2026",
-      "pedidos": 54,
-      "loggers": 432,
-      "sincronizados": 253,
-      "pendentes": 178,
-      "sem_embarque": 138,
+      "pedidos": 56,
+      "loggers": 508,
+      "sincronizados": 299,
+      "pendentes": 208,
+      "sem_embarque": 62,
       "cobranca_gru": 1,
-      "pedidos_pendentes": 24,
-      "pct": 41.2,
+      "pedidos_pendentes": 26,
+      "pct": 40.9,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 432
+      "n_sem_primeiro_sync": 508
     },
     {
       "dia_iso": "2026-12-08",

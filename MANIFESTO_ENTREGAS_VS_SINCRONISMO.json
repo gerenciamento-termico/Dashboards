@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T02:21:28",
+  "gerado_em": "2026-12-08T02:34:14",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,7 +27,7 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 527,
+    "pendentes_janela": 528,
     "cobranca_gru_janela": 52,
     "sem_embarque_efetiva": 550,
     "com_embarque_efetiva": 7244,
@@ -40,8 +40,8 @@
       "linhas": 890
     },
     "top10_agentes_pendencias": {
+      "VTCLOG - GRU": 130,
       "FOR - NT TRANSPORTE LTDA": 130,
-      "VTCLOG - GRU": 129,
       "BEL - MH FROTA TRANSPORTE": 59,
       "MCP - A A CARVALHO ROCHA ME": 38,
       "SSA - LUTY LOG": 38,
@@ -60,7 +60,7 @@
       "PE": 28,
       "PI": 27,
       "RJ": 18,
-      "MG": 16,
+      "MG": 17,
       "PR": 11
     },
     "latencia": {
@@ -345,12 +345,12 @@
       "dia_full": "03/12/2026",
       "pedidos": 62,
       "loggers": 697,
-      "sincronizados": 633,
-      "pendentes": 61,
+      "sincronizados": 632,
+      "pendentes": 62,
       "sem_embarque": 225,
       "cobranca_gru": 3,
       "pedidos_pendentes": 12,
-      "pct": 8.8,
+      "pct": 8.9,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,

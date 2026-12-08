@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T23:46:43",
+  "gerado_em": "2026-12-07T23:58:56",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,12 +27,12 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 530,
+    "pendentes_janela": 537,
     "cobranca_gru_janela": 55,
-    "sem_embarque_efetiva": 624,
-    "com_embarque_efetiva": 7535,
+    "sem_embarque_efetiva": 600,
+    "com_embarque_efetiva": 7559,
     "loggers_sem_lastsync": 80,
-    "nao_avaliados": 624,
+    "nao_avaliados": 600,
     "pedidos_com_agente": 8304,
     "dtbtransporte": {
       "consultados": 916,
@@ -47,8 +47,8 @@
       "MCP - A A CARVALHO ROCHA ME": 38,
       "VTCLOG - REC": 28,
       "THE - AERONEIVA EXPRESS": 27,
+      "VTCLOG RIO GALEAO": 16,
       "FLN - TGEX TRANSPORTES E LOCACAO DE VEIC": 13,
-      "VTCLOG RIO GALEAO": 9,
       "POA - GMB TRANSPORTES E LOGISTICA ME": 8
     },
     "top10_ufs_pendencias": {
@@ -59,14 +59,14 @@
       "AP": 38,
       "PE": 28,
       "PI": 27,
+      "RJ": 18,
       "MG": 17,
-      "SC": 13,
-      "PR": 12
+      "SC": 13
     },
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 7487,
+      "n_sem_primeiro_sync": 7511,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-07",
       "dia": "07/12",
       "dia_full": "07/12/2026",
-      "pedidos": 52,
-      "loggers": 408,
-      "sincronizados": 236,
-      "pendentes": 171,
-      "sem_embarque": 86,
+      "pedidos": 54,
+      "loggers": 432,
+      "sincronizados": 253,
+      "pendentes": 178,
+      "sem_embarque": 62,
       "cobranca_gru": 1,
-      "pedidos_pendentes": 22,
-      "pct": 41.9,
+      "pedidos_pendentes": 24,
+      "pct": 41.2,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 408
+      "n_sem_primeiro_sync": 432
     }
   ],
   "erros_validacao": {},

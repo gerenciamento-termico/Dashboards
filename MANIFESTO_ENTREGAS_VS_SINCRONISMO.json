@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T23:52:36",
+  "gerado_em": "2026-12-09T00:07:34",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,29 +19,29 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 8479,
-    "pedidos_janela": 885,
-    "loggers_ares_janela": 8290,
-    "loggers_ares_antes_dedup": 8337,
-    "dedup_dia_logger": 47,
+    "pares_janela": 8338,
+    "pedidos_janela": 804,
+    "loggers_ares_janela": 8155,
+    "loggers_ares_antes_dedup": 8198,
+    "dedup_dia_logger": 43,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 613,
-    "cobranca_gru_janela": 51,
+    "pendentes_janela": 608,
+    "cobranca_gru_janela": 50,
     "sem_embarque_efetiva": 640,
-    "com_embarque_efetiva": 7697,
+    "com_embarque_efetiva": 7558,
     "loggers_sem_lastsync": 78,
     "nao_avaliados": 640,
-    "pedidos_com_agente": 8455,
+    "pedidos_com_agente": 8314,
     "dtbtransporte": {
-      "consultados": 885,
-      "mapeados": 883,
-      "linhas": 952
+      "consultados": 804,
+      "mapeados": 802,
+      "linhas": 871
     },
     "top10_agentes_pendencias": {
-      "VTCLOG - GRU": 205,
-      "FOR - NT TRANSPORTE LTDA": 79,
+      "VTCLOG - GRU": 202,
+      "FOR - NT TRANSPORTE LTDA": 78,
       "SSA - LUTY LOG": 73,
       "BEL - MH FROTA TRANSPORTE": 59,
       "MCP - A A CARVALHO ROCHA ME": 38,
@@ -49,12 +49,12 @@
       "VTCLOG - REC": 27,
       "PMW - MK BILLIG TRANSPORTES E LOGISTICA EI": 23,
       "AJU - CASSIMIRO TRANSPORTES": 15,
-      "POA - GMB TRANSPORTES E LOGISTICA ME": 10
+      "VTCLOG RIO GALEAO": 9
     },
     "top10_ufs_pendencias": {
-      "SP": 106,
-      "RS": 89,
-      "CE": 80,
+      "SP": 103,
+      "RS": 88,
+      "CE": 79,
       "BA": 76,
       "PA": 61,
       "AP": 38,
@@ -66,32 +66,13 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 7651,
+      "n_sem_primeiro_sync": 7516,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
     }
   },
   "serie_diaria": [
-    {
-      "dia_iso": "2026-11-19",
-      "dia": "19/11",
-      "dia_full": "19/11/2026",
-      "pedidos": 79,
-      "loggers": 135,
-      "sincronizados": 129,
-      "pendentes": 5,
-      "sem_embarque": 0,
-      "cobranca_gru": 1,
-      "pedidos_pendentes": 4,
-      "pct": 3.7,
-      "n_latencia": 0,
-      "media_horas": null,
-      "mediana_horas": null,
-      "p90_horas": null,
-      "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 135
-    },
     {
       "dia_iso": "2026-11-20",
       "dia": "20/11",
@@ -452,6 +433,25 @@
       "p90_horas": null,
       "n_sync_so_gru": 0,
       "n_sem_primeiro_sync": 350
+    },
+    {
+      "dia_iso": "2026-12-09",
+      "dia": "09/12",
+      "dia_full": "09/12/2026",
+      "pedidos": 0,
+      "loggers": 0,
+      "sincronizados": 0,
+      "pendentes": 0,
+      "sem_embarque": 0,
+      "cobranca_gru": 0,
+      "pedidos_pendentes": 0,
+      "pct": 0.0,
+      "n_latencia": 0,
+      "media_horas": null,
+      "mediana_horas": null,
+      "p90_horas": null,
+      "n_sync_so_gru": 0,
+      "n_sem_primeiro_sync": 0
     }
   ],
   "erros_validacao": {},

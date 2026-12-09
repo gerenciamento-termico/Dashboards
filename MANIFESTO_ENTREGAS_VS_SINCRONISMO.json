@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09T18:46:26",
+  "gerado_em": "2026-12-09T19:03:17",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,12 +27,12 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 723,
+    "pendentes_janela": 761,
     "cobranca_gru_janela": 57,
-    "sem_embarque_efetiva": 759,
-    "com_embarque_efetiva": 8487,
+    "sem_embarque_efetiva": 706,
+    "com_embarque_efetiva": 8540,
     "loggers_sem_lastsync": 79,
-    "nao_avaliados": 759,
+    "nao_avaliados": 706,
     "pedidos_com_agente": 9366,
     "dtbtransporte": {
       "consultados": 959,
@@ -44,12 +44,12 @@
       "SSA - LUTY LOG": 78,
       "VTCLOG - REC": 56,
       "FOR - NT TRANSPORTE LTDA": 55,
+      "CGB - JR TRANSPORTES": 49,
       "MCP - A A CARVALHO ROCHA ME": 44,
       "THE - AERONEIVA EXPRESS": 36,
       "NAT - J MORAES SERVICOS DE ENTREGA": 33,
       "VTCLOG CNF - CONTAGEM": 22,
-      "POA - GMB TRANSPORTES E LOGISTICA ME": 19,
-      "PMW - MK BILLIG TRANSPORTES E LOGISTICA EI": 17
+      "POA - GMB TRANSPORTES E LOGISTICA ME": 19
     },
     "top10_ufs_pendencias": {
       "SP": 116,
@@ -58,15 +58,15 @@
       "RS": 63,
       "PE": 56,
       "CE": 55,
+      "MT": 49,
       "AP": 44,
       "PI": 37,
-      "RN": 33,
-      "PR": 19
+      "RN": 33
     },
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 8428,
+      "n_sem_primeiro_sync": 8481,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-09",
       "dia": "09/12",
       "dia_full": "09/12/2026",
-      "pedidos": 139,
-      "loggers": 843,
-      "sincronizados": 597,
-      "pendentes": 244,
-      "sem_embarque": 209,
+      "pedidos": 140,
+      "loggers": 896,
+      "sincronizados": 612,
+      "pendentes": 282,
+      "sem_embarque": 156,
       "cobranca_gru": 2,
-      "pedidos_pendentes": 59,
-      "pct": 28.9,
+      "pedidos_pendentes": 60,
+      "pct": 31.5,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 843
+      "n_sem_primeiro_sync": 896
     }
   ],
   "erros_validacao": {},

@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09T02:14:38",
+  "gerado_em": "2026-12-09T02:30:08",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -21,9 +21,9 @@
   "contagens": {
     "pares_janela": 8338,
     "pedidos_janela": 804,
-    "loggers_ares_janela": 8155,
+    "loggers_ares_janela": 8154,
     "loggers_ares_antes_dedup": 8198,
-    "dedup_dia_logger": 43,
+    "dedup_dia_logger": 44,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
@@ -40,7 +40,7 @@
       "linhas": 871
     },
     "top10_agentes_pendencias": {
-      "VTCLOG - GRU": 202,
+      "VTCLOG - GRU": 201,
       "FOR - NT TRANSPORTE LTDA": 78,
       "SSA - LUTY LOG": 73,
       "BEL - MH FROTA TRANSPORTE": 59,
@@ -48,7 +48,7 @@
       "THE - AERONEIVA EXPRESS": 27,
       "VTCLOG - REC": 27,
       "PMW - MK BILLIG TRANSPORTES E LOGISTICA EI": 23,
-      "AJU - CASSIMIRO TRANSPORTES": 15,
+      "AJU - CASSIMIRO TRANSPORTES": 16,
       "VTCLOG RIO GALEAO": 9
     },
     "top10_ufs_pendencias": {
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 7516,
+      "n_sem_primeiro_sync": 7515,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -268,8 +268,8 @@
       "dia": "30/11",
       "dia_full": "30/11/2026",
       "pedidos": 61,
-      "loggers": 1039,
-      "sincronizados": 995,
+      "loggers": 1038,
+      "sincronizados": 994,
       "pendentes": 10,
       "sem_embarque": 0,
       "cobranca_gru": 34,
@@ -280,7 +280,7 @@
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 1039
+      "n_sem_primeiro_sync": 1038
     },
     {
       "dia_iso": "2026-12-01",

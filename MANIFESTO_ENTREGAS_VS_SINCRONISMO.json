@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09T06:41:26",
+  "gerado_em": "2026-12-09T06:56:43",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -37,7 +37,7 @@
     "dtbtransporte": {
       "consultados": 804,
       "mapeados": 802,
-      "linhas": 876
+      "linhas": 877
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 201,

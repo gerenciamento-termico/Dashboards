@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09T05:41:16",
+  "gerado_em": "2026-12-09T05:56:01",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,7 +27,7 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 608,
+    "pendentes_janela": 555,
     "cobranca_gru_janela": 50,
     "sem_embarque_efetiva": 640,
     "com_embarque_efetiva": 7558,
@@ -43,25 +43,25 @@
       "VTCLOG - GRU": 201,
       "FOR - NT TRANSPORTE LTDA": 78,
       "SSA - LUTY LOG": 73,
-      "BEL - MH FROTA TRANSPORTE": 59,
       "MCP - A A CARVALHO ROCHA ME": 38,
       "THE - AERONEIVA EXPRESS": 27,
       "VTCLOG - REC": 27,
       "PMW - MK BILLIG TRANSPORTES E LOGISTICA EI": 23,
       "AJU - CASSIMIRO TRANSPORTES": 16,
-      "VTCLOG RIO GALEAO": 9
+      "VTCLOG RIO GALEAO": 9,
+      "VIX - SOULOG EXPRESS": 9
     },
     "top10_ufs_pendencias": {
       "SP": 103,
       "RS": 88,
       "CE": 79,
       "BA": 76,
-      "PA": 61,
       "AP": 38,
       "PI": 27,
       "PE": 27,
       "TO": 23,
-      "MG": 19
+      "MG": 19,
+      "SE": 16
     },
     "latencia": {
       "n_agente": 0,
@@ -402,12 +402,12 @@
       "dia_full": "07/12/2026",
       "pedidos": 59,
       "loggers": 533,
-      "sincronizados": 354,
-      "pendentes": 178,
+      "sincronizados": 407,
+      "pendentes": 125,
       "sem_embarque": 79,
       "cobranca_gru": 1,
-      "pedidos_pendentes": 22,
-      "pct": 33.4,
+      "pedidos_pendentes": 21,
+      "pct": 23.5,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,

@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09T18:17:53",
+  "gerado_em": "2026-12-09T18:32:33",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,28 +19,28 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 9386,
-    "pedidos_janela": 955,
-    "loggers_ares_janela": 9182,
-    "loggers_ares_antes_dedup": 9242,
+    "pares_janela": 9390,
+    "pedidos_janela": 959,
+    "loggers_ares_janela": 9186,
+    "loggers_ares_antes_dedup": 9246,
     "dedup_dia_logger": 60,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 729,
+    "pendentes_janela": 732,
     "cobranca_gru_janela": 57,
     "sem_embarque_efetiva": 759,
-    "com_embarque_efetiva": 8483,
+    "com_embarque_efetiva": 8487,
     "loggers_sem_lastsync": 79,
     "nao_avaliados": 759,
-    "pedidos_com_agente": 9362,
+    "pedidos_com_agente": 9366,
     "dtbtransporte": {
-      "consultados": 955,
-      "mapeados": 953,
-      "linhas": 1033
+      "consultados": 959,
+      "mapeados": 957,
+      "linhas": 1037
     },
     "top10_agentes_pendencias": {
-      "VTCLOG - GRU": 247,
+      "VTCLOG - GRU": 251,
       "SSA - LUTY LOG": 78,
       "VTCLOG - REC": 56,
       "FOR - NT TRANSPORTE LTDA": 55,
@@ -48,14 +48,14 @@
       "THE - AERONEIVA EXPRESS": 36,
       "NAT - J MORAES SERVICOS DE ENTREGA": 33,
       "VTCLOG CNF - CONTAGEM": 22,
-      "POA - GMB TRANSPORTES E LOGISTICA ME": 20,
+      "POA - GMB TRANSPORTES E LOGISTICA ME": 19,
       "CGB - JR TRANSPORTES": 17
     },
     "top10_ufs_pendencias": {
-      "SP": 112,
+      "SP": 116,
       "MG": 108,
       "BA": 86,
-      "RS": 64,
+      "RS": 63,
       "PE": 56,
       "CE": 55,
       "AP": 44,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 8424,
+      "n_sem_primeiro_sync": 8428,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-09",
       "dia": "09/12",
       "dia_full": "09/12/2026",
-      "pedidos": 135,
-      "loggers": 839,
-      "sincronizados": 587,
-      "pendentes": 250,
+      "pedidos": 139,
+      "loggers": 843,
+      "sincronizados": 588,
+      "pendentes": 253,
       "sem_embarque": 209,
       "cobranca_gru": 2,
-      "pedidos_pendentes": 58,
-      "pct": 29.8,
+      "pedidos_pendentes": 62,
+      "pct": 30.0,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 839
+      "n_sem_primeiro_sync": 843
     }
   ],
   "erros_validacao": {},

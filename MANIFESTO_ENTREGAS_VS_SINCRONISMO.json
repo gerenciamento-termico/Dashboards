@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09T18:32:33",
+  "gerado_em": "2026-12-09T18:46:26",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,7 +27,7 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 732,
+    "pendentes_janela": 723,
     "cobranca_gru_janela": 57,
     "sem_embarque_efetiva": 759,
     "com_embarque_efetiva": 8487,
@@ -49,7 +49,7 @@
       "NAT - J MORAES SERVICOS DE ENTREGA": 33,
       "VTCLOG CNF - CONTAGEM": 22,
       "POA - GMB TRANSPORTES E LOGISTICA ME": 19,
-      "CGB - JR TRANSPORTES": 17
+      "PMW - MK BILLIG TRANSPORTES E LOGISTICA EI": 17
     },
     "top10_ufs_pendencias": {
       "SP": 116,
@@ -440,12 +440,12 @@
       "dia_full": "09/12/2026",
       "pedidos": 139,
       "loggers": 843,
-      "sincronizados": 588,
-      "pendentes": 253,
+      "sincronizados": 597,
+      "pendentes": 244,
       "sem_embarque": 209,
       "cobranca_gru": 2,
-      "pedidos_pendentes": 62,
-      "pct": 30.0,
+      "pedidos_pendentes": 59,
+      "pct": 28.9,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,

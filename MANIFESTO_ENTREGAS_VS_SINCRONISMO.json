@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09T18:02:29",
+  "gerado_em": "2026-12-09T18:17:53",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,12 +27,12 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 714,
+    "pendentes_janela": 729,
     "cobranca_gru_janela": 57,
-    "sem_embarque_efetiva": 780,
-    "com_embarque_efetiva": 8462,
+    "sem_embarque_efetiva": 759,
+    "com_embarque_efetiva": 8483,
     "loggers_sem_lastsync": 79,
-    "nao_avaliados": 780,
+    "nao_avaliados": 759,
     "pedidos_com_agente": 9362,
     "dtbtransporte": {
       "consultados": 955,
@@ -49,7 +49,7 @@
       "NAT - J MORAES SERVICOS DE ENTREGA": 33,
       "VTCLOG CNF - CONTAGEM": 22,
       "POA - GMB TRANSPORTES E LOGISTICA ME": 20,
-      "PMW - MK BILLIG TRANSPORTES E LOGISTICA EI": 17
+      "CGB - JR TRANSPORTES": 17
     },
     "top10_ufs_pendencias": {
       "SP": 112,
@@ -61,12 +61,12 @@
       "AP": 44,
       "PI": 37,
       "RN": 33,
-      "TO": 17
+      "PR": 19
     },
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 8403,
+      "n_sem_primeiro_sync": 8424,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-09",
       "dia": "09/12",
       "dia_full": "09/12/2026",
-      "pedidos": 132,
-      "loggers": 818,
-      "sincronizados": 581,
-      "pendentes": 235,
-      "sem_embarque": 230,
+      "pedidos": 135,
+      "loggers": 839,
+      "sincronizados": 587,
+      "pendentes": 250,
+      "sem_embarque": 209,
       "cobranca_gru": 2,
-      "pedidos_pendentes": 55,
-      "pct": 28.7,
+      "pedidos_pendentes": 58,
+      "pct": 29.8,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 818
+      "n_sem_primeiro_sync": 839
     }
   ],
   "erros_validacao": {},

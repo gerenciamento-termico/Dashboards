@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09T20:05:44",
+  "gerado_em": "2026-12-09T20:23:21",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,25 +19,25 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 9413,
-    "pedidos_janela": 962,
+    "pares_janela": 9414,
+    "pedidos_janela": 963,
     "loggers_ares_janela": 9209,
-    "loggers_ares_antes_dedup": 9269,
-    "dedup_dia_logger": 60,
+    "loggers_ares_antes_dedup": 9270,
+    "dedup_dia_logger": 61,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
     "pendentes_janela": 778,
     "cobranca_gru_janela": 57,
     "sem_embarque_efetiva": 706,
-    "com_embarque_efetiva": 8563,
+    "com_embarque_efetiva": 8564,
     "loggers_sem_lastsync": 79,
     "nao_avaliados": 706,
-    "pedidos_com_agente": 9389,
+    "pedidos_com_agente": 9390,
     "dtbtransporte": {
-      "consultados": 962,
-      "mapeados": 960,
-      "linhas": 1040
+      "consultados": 963,
+      "mapeados": 961,
+      "linhas": 1041
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 250,
@@ -438,13 +438,13 @@
       "dia_iso": "2026-12-09",
       "dia": "09/12",
       "dia_full": "09/12/2026",
-      "pedidos": 143,
+      "pedidos": 144,
       "loggers": 919,
       "sincronizados": 614,
       "pendentes": 303,
       "sem_embarque": 156,
       "cobranca_gru": 2,
-      "pedidos_pendentes": 61,
+      "pedidos_pendentes": 62,
       "pct": 33.0,
       "n_latencia": 0,
       "media_horas": null,

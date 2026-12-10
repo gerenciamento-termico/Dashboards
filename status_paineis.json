@@ -1,5 +1,5 @@
 ﻿{
-    "gerado_em":  "2026-12-10T15:46:37",
+    "gerado_em":  "2026-12-10T16:00:32",
     "intervalo_min":  10,
     "paineis":  [
                     {
@@ -8,19 +8,19 @@
                     },
                     {
                         "arquivo":  "ESTOQUE_DATALOGGERS.html",
-                        "atualizado_em":  "2026-12-10T15:32:33"
+                        "atualizado_em":  "2026-12-10T15:48:31"
                     },
                     {
                         "arquivo":  "CONTROLE_ENTREGAS_20D.html",
-                        "atualizado_em":  "2026-12-10T15:36:07"
+                        "atualizado_em":  "2026-12-10T15:52:19"
                     },
                     {
                         "arquivo":  "REVERSA_DATALOGGERS.html",
-                        "atualizado_em":  "2026-12-10T15:35:41"
+                        "atualizado_em":  "2026-12-10T15:51:55"
                     },
                     {
                         "arquivo":  "REVERSA_FORTEX.html",
-                        "atualizado_em":  "2026-12-10T15:36:34"
+                        "atualizado_em":  "2026-12-10T15:52:48"
                     },
                     {
                         "arquivo":  "GESTAO_DISPOSITIVOS.html",
@@ -52,7 +52,7 @@
                     },
                     {
                         "arquivo":  "ENTREGAS_VS_SINCRONISMO.html",
-                        "atualizado_em":  "2026-12-10T15:40:27"
+                        "atualizado_em":  "2026-12-10T15:58:24"
                     },
                     {
                         "arquivo":  "SINCRONISMO_48H.html",
@@ -60,7 +60,7 @@
                     },
                     {
                         "arquivo":  "RETIRADA_AEROPORTO.html",
-                        "atualizado_em":  "2026-12-10T15:42:00"
+                        "atualizado_em":  "2026-12-10T15:59:55"
                     }
                 ]
 }

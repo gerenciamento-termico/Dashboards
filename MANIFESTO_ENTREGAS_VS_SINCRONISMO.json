@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-10T08:58:21",
+  "gerado_em": "2026-12-10T09:14:48",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,7 +27,7 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 768,
+    "pendentes_janela": 752,
     "cobranca_gru_janela": 56,
     "sem_embarque_efetiva": 706,
     "com_embarque_efetiva": 8577,
@@ -48,8 +48,8 @@
       "MCP - A A CARVALHO ROCHA ME": 44,
       "THE - AERONEIVA EXPRESS": 36,
       "NAT - J MORAES SERVICOS DE ENTREGA": 33,
-      "BVB - J PIMENTEL S. CUNHA LTDA": 19,
-      "PMW - MK BILLIG TRANSPORTES E LOGISTICA EI": 17
+      "PMW - MK BILLIG TRANSPORTES E LOGISTICA EI": 17,
+      "POA - GMB TRANSPORTES E LOGISTICA ME": 16
     },
     "top10_ufs_pendencias": {
       "SP": 116,
@@ -421,12 +421,12 @@
       "dia_full": "09/12/2026",
       "pedidos": 158,
       "loggers": 933,
-      "sincronizados": 639,
-      "pendentes": 292,
+      "sincronizados": 655,
+      "pendentes": 276,
       "sem_embarque": 156,
       "cobranca_gru": 2,
-      "pedidos_pendentes": 64,
-      "pct": 31.3,
+      "pedidos_pendentes": 59,
+      "pct": 29.6,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,

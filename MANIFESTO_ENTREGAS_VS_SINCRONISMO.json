@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-10T03:15:40",
+  "gerado_em": "2026-12-10T03:29:32",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -21,9 +21,9 @@
   "contagens": {
     "pares_janela": 9412,
     "pedidos_janela": 971,
-    "loggers_ares_janela": 9206,
+    "loggers_ares_janela": 9205,
     "loggers_ares_antes_dedup": 9268,
-    "dedup_dia_logger": 62,
+    "dedup_dia_logger": 63,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 8501,
+      "n_sem_primeiro_sync": 8500,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -287,8 +287,8 @@
       "dia": "02/12",
       "dia_full": "02/12/2026",
       "pedidos": 72,
-      "loggers": 551,
-      "sincronizados": 531,
+      "loggers": 550,
+      "sincronizados": 530,
       "pendentes": 18,
       "sem_embarque": 70,
       "cobranca_gru": 2,
@@ -299,7 +299,7 @@
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 551
+      "n_sem_primeiro_sync": 550
     },
     {
       "dia_iso": "2026-12-03",

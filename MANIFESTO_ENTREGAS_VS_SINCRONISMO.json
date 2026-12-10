@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09T21:09:58",
+  "gerado_em": "2026-12-09T21:23:22",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,25 +19,25 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 9415,
-    "pedidos_janela": 964,
-    "loggers_ares_janela": 9210,
-    "loggers_ares_antes_dedup": 9271,
+    "pares_janela": 9417,
+    "pedidos_janela": 966,
+    "loggers_ares_janela": 9212,
+    "loggers_ares_antes_dedup": 9273,
     "dedup_dia_logger": 61,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 778,
+    "pendentes_janela": 780,
     "cobranca_gru_janela": 57,
-    "sem_embarque_efetiva": 707,
-    "com_embarque_efetiva": 8564,
+    "sem_embarque_efetiva": 706,
+    "com_embarque_efetiva": 8567,
     "loggers_sem_lastsync": 79,
-    "nao_avaliados": 707,
-    "pedidos_com_agente": 9391,
+    "nao_avaliados": 706,
+    "pedidos_com_agente": 9393,
     "dtbtransporte": {
-      "consultados": 964,
-      "mapeados": 962,
-      "linhas": 1042
+      "consultados": 966,
+      "mapeados": 964,
+      "linhas": 1044
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 250,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 8504,
+      "n_sem_primeiro_sync": 8507,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-09",
       "dia": "09/12",
       "dia_full": "09/12/2026",
-      "pedidos": 144,
-      "loggers": 919,
-      "sincronizados": 614,
-      "pendentes": 303,
-      "sem_embarque": 157,
+      "pedidos": 147,
+      "loggers": 922,
+      "sincronizados": 615,
+      "pendentes": 305,
+      "sem_embarque": 156,
       "cobranca_gru": 2,
-      "pedidos_pendentes": 62,
-      "pct": 33.0,
+      "pedidos_pendentes": 64,
+      "pct": 33.1,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 919
+      "n_sem_primeiro_sync": 922
     }
   ],
   "erros_validacao": {},

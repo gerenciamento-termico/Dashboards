@@ -1,6 +1,6 @@
 window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
   "fonte": "VTC STAGE (vtc_stage.documentos)",
-  "geradoEm": "09/12/2026 21:12:30",
+  "geradoEm": "09/12/2026 21:28:05",
   "summary": {
     "ARES": {
       "totalEstoque": null,
@@ -30,7 +30,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
     },
     "SENSOR VTC": {
       "totalEstoque": null,
-      "loggersTransito": 797,
+      "loggersTransito": 796,
       "loggersEntregues": 7098,
       "loggersRetornados": 1951,
       "registrosEntregas": 151786,
@@ -69,7 +69,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
     },
     "ALL": {
       "totalEstoque": null,
-      "loggersTransito": 797,
+      "loggersTransito": 796,
       "loggersEntregues": 7098,
       "loggersRetornados": 1951,
       "registrosEntregas": 158723,

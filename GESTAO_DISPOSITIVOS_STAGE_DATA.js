@@ -1,6 +1,6 @@
 window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
   "fonte": "VTC STAGE (vtc_stage.documentos)",
-  "geradoEm": "09/12/2026 20:41:24",
+  "geradoEm": "09/12/2026 20:59:15",
   "summary": {
     "ARES": {
       "totalEstoque": null,
@@ -85,9 +85,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
   "operacionalEstoqueFonte": "ESTOQUE_DATALOGGERS.html :: const STATES",
   "operacionalEstoque": {
     "ALL": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
@@ -111,19 +111,19 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           290,
           332,
           528,
-          752,
+          754,
           924,
           1039,
           5492,
           6065
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "CF - Apto ao Uso",
@@ -140,7 +140,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "AGENTE"
         ],
         "values": [
-          153,
+          151,
           179,
           211,
           251,
@@ -148,13 +148,13 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           528,
           679,
-          752,
+          754,
           886,
           3058,
           5427
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES COM SONDA": {
       "aptoUso": 0,
@@ -239,9 +239,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
       "ultimaAtualizacao": "09/12/2026 13:19"
     },
     "ARES|ARES COM SONDA": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "CF - Apto ao Uso",
@@ -258,7 +258,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "AGENTE"
         ],
         "values": [
-          153,
+          151,
           179,
           211,
           252,
@@ -266,18 +266,18 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           528,
           695,
-          752,
+          754,
           1036,
           3738,
           5480
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES|SENSOR VTC": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "CF - Apto ao Uso",
@@ -294,26 +294,26 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "AGENTE"
         ],
         "values": [
-          153,
+          151,
           179,
           211,
           251,
           290,
           332,
           528,
-          752,
+          754,
           847,
           888,
           3386,
           5439
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES|SHIELD": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
@@ -338,18 +338,18 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           528,
           729,
-          752,
+          754,
           887,
           3168,
           5427
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES|SYOS": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "CF - Apto ao Uso",
@@ -366,7 +366,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "AGENTE"
         ],
         "values": [
-          153,
+          151,
           179,
           211,
           251,
@@ -374,13 +374,13 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           528,
           690,
-          752,
+          754,
           886,
           4947,
           5427
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES COM SONDA|SENSOR VTC": {
       "aptoUso": 0,
@@ -525,9 +525,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
       "ultimaAtualizacao": "09/12/2026 17:06"
     },
     "ARES|ARES COM SONDA|SENSOR VTC": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "CF - Apto ao Uso",
@@ -544,26 +544,26 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "AGENTE"
         ],
         "values": [
-          153,
+          151,
           179,
           211,
           252,
           290,
           332,
           528,
-          752,
+          754,
           863,
           1038,
           4066,
           5492
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES|ARES COM SONDA|SHIELD": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
@@ -588,18 +588,18 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           528,
           745,
-          752,
+          754,
           1037,
           3848,
           5480
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES|ARES COM SONDA|SYOS": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "CF - Apto ao Uso",
@@ -616,7 +616,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "Sem Mapeamento"
         ],
         "values": [
-          153,
+          151,
           179,
           211,
           252,
@@ -624,18 +624,18 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           528,
           706,
-          752,
+          754,
           1036,
           5480,
           5627
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES|SENSOR VTC|SHIELD": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
@@ -659,19 +659,19 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           290,
           332,
           528,
-          752,
+          754,
           889,
           897,
           3496,
           5439
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES|SENSOR VTC|SYOS": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "CF - Apto ao Uso",
@@ -688,26 +688,26 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "AGENTE"
         ],
         "values": [
-          153,
+          151,
           179,
           211,
           251,
           290,
           332,
           528,
-          752,
+          754,
           858,
           888,
           5275,
           5439
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES|SHIELD|SYOS": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
@@ -732,13 +732,13 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           528,
           740,
-          752,
+          754,
           887,
           5057,
           5427
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES COM SONDA|SENSOR VTC|SHIELD": {
       "aptoUso": 0,
@@ -845,9 +845,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
       "ultimaAtualizacao": "09/12/2026 17:06"
     },
     "ARES|ARES COM SONDA|SENSOR VTC|SHIELD": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
@@ -871,19 +871,19 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           290,
           332,
           528,
-          752,
+          754,
           913,
           1039,
           4176,
           5492
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES|ARES COM SONDA|SENSOR VTC|SYOS": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "CF - Apto ao Uso",
@@ -900,26 +900,26 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "Sem Mapeamento"
         ],
         "values": [
-          153,
+          151,
           179,
           211,
           252,
           290,
           332,
           528,
-          752,
+          754,
           874,
           1038,
           5492,
           5955
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES|ARES COM SONDA|SHIELD|SYOS": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
@@ -943,19 +943,19 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           290,
           332,
           528,
-          752,
+          754,
           756,
           1037,
           5480,
           5737
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES|SENSOR VTC|SHIELD|SYOS": {
-      "aptoUso": 145,
+      "aptoUso": 143,
       "aguardandoRecebimento": 244,
-      "embAguardandoExpedicao": 627,
+      "embAguardandoExpedicao": 629,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
@@ -979,14 +979,14 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           290,
           332,
           528,
-          752,
+          754,
           889,
           908,
           5385,
           5439
         ]
       },
-      "ultimaAtualizacao": "09/12/2026 19:53"
+      "ultimaAtualizacao": "09/12/2026 20:47"
     },
     "ARES COM SONDA|SENSOR VTC|SHIELD|SYOS": {
       "aptoUso": 0,

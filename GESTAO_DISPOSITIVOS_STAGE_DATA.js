@@ -1,6 +1,6 @@
 window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
   "fonte": "VTC STAGE (vtc_stage.documentos)",
-  "geradoEm": "10/12/2026 18:46:04",
+  "geradoEm": "10/12/2026 19:12:05",
   "summary": {
     "ARES": {
       "totalEstoque": null,
@@ -30,9 +30,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
     },
     "SENSOR VTC": {
       "totalEstoque": null,
-      "loggersTransito": 982,
+      "loggersTransito": 970,
       "loggersEntregues": 7250,
-      "loggersRetornados": 1793,
+      "loggersRetornados": 1781,
       "registrosEntregas": 152561,
       "registrosEstoque": 0,
       "semStatus": 0,
@@ -69,9 +69,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
     },
     "ALL": {
       "totalEstoque": null,
-      "loggersTransito": 982,
+      "loggersTransito": 970,
       "loggersEntregues": 7250,
-      "loggersRetornados": 1793,
+      "loggersRetornados": 1781,
       "registrosEntregas": 159498,
       "registrosEstoque": 0,
       "semStatus": 0,
@@ -118,7 +118,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           6178
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES": {
       "aptoUso": 171,
@@ -154,7 +154,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           5681
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES COM SONDA": {
       "aptoUso": 0,
@@ -272,7 +272,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           5734
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES|SENSOR VTC": {
       "aptoUso": 171,
@@ -308,7 +308,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           5693
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES|SHIELD": {
       "aptoUso": 171,
@@ -344,7 +344,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           5681
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES|SYOS": {
       "aptoUso": 171,
@@ -380,7 +380,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           5681
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES COM SONDA|SENSOR VTC": {
       "aptoUso": 0,
@@ -558,7 +558,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           5746
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES|ARES COM SONDA|SHIELD": {
       "aptoUso": 171,
@@ -594,7 +594,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           5734
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES|ARES COM SONDA|SYOS": {
       "aptoUso": 171,
@@ -630,7 +630,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           5740
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES|SENSOR VTC|SHIELD": {
       "aptoUso": 171,
@@ -666,7 +666,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           5693
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES|SENSOR VTC|SYOS": {
       "aptoUso": 171,
@@ -702,7 +702,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           5693
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES|SHIELD|SYOS": {
       "aptoUso": 171,
@@ -738,7 +738,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           5681
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES COM SONDA|SENSOR VTC|SHIELD": {
       "aptoUso": 0,
@@ -878,7 +878,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           5746
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES|ARES COM SONDA|SENSOR VTC|SYOS": {
       "aptoUso": 171,
@@ -914,7 +914,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           6068
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES|ARES COM SONDA|SHIELD|SYOS": {
       "aptoUso": 171,
@@ -950,7 +950,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           5850
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES|SENSOR VTC|SHIELD|SYOS": {
       "aptoUso": 171,
@@ -986,7 +986,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           5693
         ]
       },
-      "ultimaAtualizacao": "10/12/2026 18:24"
+      "ultimaAtualizacao": "10/12/2026 18:41"
     },
     "ARES COM SONDA|SENSOR VTC|SHIELD|SYOS": {
       "aptoUso": 0,

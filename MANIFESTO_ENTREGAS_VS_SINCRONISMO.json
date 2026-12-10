@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-10T10:41:49",
+  "gerado_em": "2026-12-10T11:01:50",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,25 +19,25 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 9441,
-    "pedidos_janela": 989,
-    "loggers_ares_janela": 9234,
-    "loggers_ares_antes_dedup": 9297,
+    "pares_janela": 9443,
+    "pedidos_janela": 991,
+    "loggers_ares_janela": 9236,
+    "loggers_ares_antes_dedup": 9299,
     "dedup_dia_logger": 63,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
     "pendentes_janela": 756,
-    "cobranca_gru_janela": 53,
-    "sem_embarque_efetiva": 706,
-    "com_embarque_efetiva": 8591,
+    "cobranca_gru_janela": 52,
+    "sem_embarque_efetiva": 707,
+    "com_embarque_efetiva": 8592,
     "loggers_sem_lastsync": 79,
-    "nao_avaliados": 706,
-    "pedidos_com_agente": 9417,
+    "nao_avaliados": 707,
+    "pedidos_com_agente": 9419,
     "dtbtransporte": {
-      "consultados": 989,
-      "mapeados": 987,
-      "linhas": 1069
+      "consultados": 991,
+      "mapeados": 989,
+      "linhas": 1071
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 251,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 8529,
+      "n_sem_primeiro_sync": 8530,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -383,10 +383,10 @@
       "dia_full": "07/12/2026",
       "pedidos": 61,
       "loggers": 535,
-      "sincronizados": 411,
+      "sincronizados": 412,
       "pendentes": 121,
       "sem_embarque": 79,
-      "cobranca_gru": 3,
+      "cobranca_gru": 2,
       "pedidos_pendentes": 21,
       "pct": 22.6,
       "n_latencia": 0,
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-10",
       "dia": "10/12",
       "dia_full": "10/12/2026",
-      "pedidos": 7,
-      "loggers": 17,
-      "sincronizados": 14,
+      "pedidos": 8,
+      "loggers": 18,
+      "sincronizados": 15,
       "pendentes": 3,
-      "sem_embarque": 0,
+      "sem_embarque": 1,
       "cobranca_gru": 0,
       "pedidos_pendentes": 3,
-      "pct": 17.6,
+      "pct": 16.7,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 17
+      "n_sem_primeiro_sync": 18
     }
   ],
   "erros_validacao": {},

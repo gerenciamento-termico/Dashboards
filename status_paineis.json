@@ -1,5 +1,5 @@
 ﻿{
-    "gerado_em":  "2026-12-10T16:00:32",
+    "gerado_em":  "2026-12-10T16:06:18",
     "intervalo_min":  10,
     "paineis":  [
                     {
@@ -8,11 +8,11 @@
                     },
                     {
                         "arquivo":  "ESTOQUE_DATALOGGERS.html",
-                        "atualizado_em":  "2026-12-10T15:48:31"
+                        "atualizado_em":  "2026-12-10T16:02:14"
                     },
                     {
                         "arquivo":  "CONTROLE_ENTREGAS_20D.html",
-                        "atualizado_em":  "2026-12-10T15:52:19"
+                        "atualizado_em":  "2026-12-10T16:02:47"
                     },
                     {
                         "arquivo":  "REVERSA_DATALOGGERS.html",
@@ -20,7 +20,7 @@
                     },
                     {
                         "arquivo":  "REVERSA_FORTEX.html",
-                        "atualizado_em":  "2026-12-10T15:52:48"
+                        "atualizado_em":  "2026-12-10T16:03:17"
                     },
                     {
                         "arquivo":  "GESTAO_DISPOSITIVOS.html",
@@ -40,15 +40,15 @@
                     },
                     {
                         "arquivo":  "INDICADOR_CAIXA_33L.html",
-                        "atualizado_em":  "2026-12-10T15:43:44"
+                        "atualizado_em":  "2026-12-10T16:03:52"
                     },
                     {
                         "arquivo":  "INDICADOR_CAIXA_42L.html",
-                        "atualizado_em":  "2026-12-10T15:43:58"
+                        "atualizado_em":  "2026-12-10T16:04:03"
                     },
                     {
                         "arquivo":  "INDICADOR_CAIXAS_GERAL.html",
-                        "atualizado_em":  "2026-12-10T15:44:19"
+                        "atualizado_em":  "2026-12-10T16:04:22"
                     },
                     {
                         "arquivo":  "ENTREGAS_VS_SINCRONISMO.html",

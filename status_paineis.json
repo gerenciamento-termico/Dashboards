@@ -1,5 +1,5 @@
 ﻿{
-    "gerado_em":  "2026-12-10T16:17:17",
+    "gerado_em":  "2026-12-10T16:33:13",
     "intervalo_min":  10,
     "paineis":  [
                     {
@@ -8,11 +8,11 @@
                     },
                     {
                         "arquivo":  "ESTOQUE_DATALOGGERS.html",
-                        "atualizado_em":  "2026-12-10T16:12:15"
+                        "atualizado_em":  "2026-12-10T16:22:13"
                     },
                     {
                         "arquivo":  "CONTROLE_ENTREGAS_20D.html",
-                        "atualizado_em":  "2026-12-10T16:12:48"
+                        "atualizado_em":  "2026-12-10T16:22:43"
                     },
                     {
                         "arquivo":  "REVERSA_DATALOGGERS.html",
@@ -20,7 +20,7 @@
                     },
                     {
                         "arquivo":  "REVERSA_FORTEX.html",
-                        "atualizado_em":  "2026-12-10T16:13:16"
+                        "atualizado_em":  "2026-12-10T16:23:11"
                     },
                     {
                         "arquivo":  "GESTAO_DISPOSITIVOS.html",
@@ -32,7 +32,7 @@
                     },
                     {
                         "arquivo":  "INDICADOR_VTCBOX.html",
-                        "atualizado_em":  "2026-12-10T16:16:33"
+                        "atualizado_em":  "2026-12-10T16:29:52"
                     },
                     {
                         "arquivo":  "INDICADOR_CAIXA_VELHA_130L.html",
@@ -40,19 +40,19 @@
                     },
                     {
                         "arquivo":  "INDICADOR_CAIXA_33L.html",
-                        "atualizado_em":  "2026-12-10T16:03:52"
+                        "atualizado_em":  "2026-12-10T16:30:35"
                     },
                     {
                         "arquivo":  "INDICADOR_CAIXA_42L.html",
-                        "atualizado_em":  "2026-12-10T16:04:03"
+                        "atualizado_em":  "2026-12-10T16:30:49"
                     },
                     {
                         "arquivo":  "INDICADOR_CAIXAS_GERAL.html",
-                        "atualizado_em":  "2026-12-10T16:04:22"
+                        "atualizado_em":  "2026-12-10T16:31:13"
                     },
                     {
                         "arquivo":  "ENTREGAS_VS_SINCRONISMO.html",
-                        "atualizado_em":  "2026-12-10T15:58:24"
+                        "atualizado_em":  "2026-12-10T16:29:14"
                     },
                     {
                         "arquivo":  "SINCRONISMO_48H.html",

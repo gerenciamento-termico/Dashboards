@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-10T01:42:35",
+  "gerado_em": "2026-12-10T02:00:11",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -21,13 +21,13 @@
   "contagens": {
     "pares_janela": 9412,
     "pedidos_janela": 971,
-    "loggers_ares_janela": 9207,
+    "loggers_ares_janela": 9206,
     "loggers_ares_antes_dedup": 9268,
-    "dedup_dia_logger": 61,
+    "dedup_dia_logger": 62,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 789,
+    "pendentes_janela": 790,
     "cobranca_gru_janela": 57,
     "sem_embarque_efetiva": 706,
     "com_embarque_efetiva": 8562,
@@ -41,7 +41,7 @@
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 250,
-      "SSA - LUTY LOG": 79,
+      "SSA - LUTY LOG": 80,
       "FOR - NT TRANSPORTE LTDA": 56,
       "VTCLOG - REC": 56,
       "CGB - JR TRANSPORTES": 49,
@@ -54,7 +54,7 @@
     "top10_ufs_pendencias": {
       "SP": 116,
       "MG": 108,
-      "BA": 87,
+      "BA": 88,
       "RS": 63,
       "CE": 56,
       "PE": 56,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 8502,
+      "n_sem_primeiro_sync": 8501,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -268,8 +268,8 @@
       "dia": "01/12",
       "dia_full": "01/12/2026",
       "pedidos": 85,
-      "loggers": 841,
-      "sincronizados": 794,
+      "loggers": 840,
+      "sincronizados": 793,
       "pendentes": 44,
       "sem_embarque": 1,
       "cobranca_gru": 3,
@@ -280,7 +280,7 @@
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 841
+      "n_sem_primeiro_sync": 840
     },
     {
       "dia_iso": "2026-12-02",
@@ -288,12 +288,12 @@
       "dia_full": "02/12/2026",
       "pedidos": 72,
       "loggers": 551,
-      "sincronizados": 532,
-      "pendentes": 17,
+      "sincronizados": 531,
+      "pendentes": 18,
       "sem_embarque": 70,
       "cobranca_gru": 2,
-      "pedidos_pendentes": 7,
-      "pct": 3.1,
+      "pedidos_pendentes": 8,
+      "pct": 3.3,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,

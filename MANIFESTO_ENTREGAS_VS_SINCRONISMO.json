@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-11T12:35:04",
+  "gerado_em": "2026-12-11T12:49:49",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,25 +19,25 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 9847,
-    "pedidos_janela": 1111,
-    "loggers_ares_janela": 9638,
-    "loggers_ares_antes_dedup": 9703,
+    "pares_janela": 9848,
+    "pedidos_janela": 1112,
+    "loggers_ares_janela": 9639,
+    "loggers_ares_antes_dedup": 9704,
     "dedup_dia_logger": 65,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 670,
+    "pendentes_janela": 669,
     "cobranca_gru_janela": 69,
     "sem_embarque_efetiva": 585,
-    "com_embarque_efetiva": 9118,
+    "com_embarque_efetiva": 9119,
     "loggers_sem_lastsync": 69,
     "nao_avaliados": 585,
-    "pedidos_com_agente": 9805,
+    "pedidos_com_agente": 9806,
     "dtbtransporte": {
-      "consultados": 1111,
-      "mapeados": 1108,
-      "linhas": 1194
+      "consultados": 1112,
+      "mapeados": 1109,
+      "linhas": 1195
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 241,
@@ -53,7 +53,7 @@
     },
     "top10_ufs_pendencias": {
       "SP": 107,
-      "MG": 96,
+      "MG": 95,
       "BA": 61,
       "RS": 60,
       "PE": 58,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 9054,
+      "n_sem_primeiro_sync": 9055,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -402,12 +402,12 @@
       "dia_full": "09/12/2026",
       "pedidos": 180,
       "loggers": 981,
-      "sincronizados": 784,
-      "pendentes": 191,
+      "sincronizados": 785,
+      "pendentes": 190,
       "sem_embarque": 60,
       "cobranca_gru": 6,
-      "pedidos_pendentes": 54,
-      "pct": 19.5,
+      "pedidos_pendentes": 53,
+      "pct": 19.4,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-11",
       "dia": "11/12",
       "dia_full": "11/12/2026",
-      "pedidos": 15,
-      "loggers": 78,
-      "sincronizados": 50,
+      "pedidos": 16,
+      "loggers": 79,
+      "sincronizados": 51,
       "pendentes": 28,
       "sem_embarque": 0,
       "cobranca_gru": 0,
       "pedidos_pendentes": 8,
-      "pct": 35.9,
+      "pct": 35.4,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 78
+      "n_sem_primeiro_sync": 79
     }
   ],
   "erros_validacao": {},

@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-11T14:48:22",
+  "gerado_em": "2026-12-11T15:03:12",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,25 +19,25 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 9858,
-    "pedidos_janela": 1122,
-    "loggers_ares_janela": 9649,
-    "loggers_ares_antes_dedup": 9714,
+    "pares_janela": 9870,
+    "pedidos_janela": 1125,
+    "loggers_ares_janela": 9661,
+    "loggers_ares_antes_dedup": 9726,
     "dedup_dia_logger": 65,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 720,
+    "pendentes_janela": 723,
     "cobranca_gru_janela": 55,
-    "sem_embarque_efetiva": 534,
-    "com_embarque_efetiva": 9180,
+    "sem_embarque_efetiva": 536,
+    "com_embarque_efetiva": 9190,
     "loggers_sem_lastsync": 69,
-    "nao_avaliados": 534,
-    "pedidos_com_agente": 9816,
+    "nao_avaliados": 536,
+    "pedidos_com_agente": 9828,
     "dtbtransporte": {
-      "consultados": 1122,
-      "mapeados": 1119,
-      "linhas": 1205
+      "consultados": 1125,
+      "mapeados": 1122,
+      "linhas": 1208
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 295,
@@ -47,7 +47,7 @@
       "THE - AERONEIVA EXPRESS": 42,
       "FOR - NT TRANSPORTE LTDA": 33,
       "AJU - CASSIMIRO TRANSPORTES": 25,
-      "JPA - LIDER CARGAS": 19,
+      "JPA - LIDER CARGAS": 22,
       "BEL - MH FROTA TRANSPORTE": 18,
       "POA - GMB TRANSPORTES E LOGISTICA ME": 16
     },
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 9116,
+      "n_sem_primeiro_sync": 9126,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -385,7 +385,7 @@
       "loggers": 415,
       "sincronizados": 331,
       "pendentes": 84,
-      "sem_embarque": 96,
+      "sem_embarque": 97,
       "cobranca_gru": 0,
       "pedidos_pendentes": 16,
       "pct": 20.2,
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-11",
       "dia": "11/12",
       "dia_full": "11/12/2026",
-      "pedidos": 26,
-      "loggers": 139,
-      "sincronizados": 57,
-      "pendentes": 82,
-      "sem_embarque": 0,
+      "pedidos": 27,
+      "loggers": 149,
+      "sincronizados": 64,
+      "pendentes": 85,
+      "sem_embarque": 1,
       "cobranca_gru": 0,
-      "pedidos_pendentes": 12,
-      "pct": 59.0,
+      "pedidos_pendentes": 13,
+      "pct": 57.0,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 139
+      "n_sem_primeiro_sync": 149
     }
   ],
   "erros_validacao": {},

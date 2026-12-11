@@ -1,5 +1,4 @@
 ﻿Dia;Pedidos entregues;Loggers ARES entregues;Sincronizados;Pendentes agente;Cobranca GRU;Registro de entrega ausente;% pendência;Pedidos com pendência;N latencia agente;Media horas ate 1o sync;Mediana horas ate 1o sync;P90 horas ate 1o sync;So sincronizou em GRU;Sem 1o sync
-21/11/2026;1;1;1;0;0;0;0.0;0;0;;;;0;1
 22/11/2026;0;0;0;0;0;0;0.0;0;0;;;;0;0
 23/11/2026;43;109;105;3;1;0;2.8;3;0;;;;0;109
 24/11/2026;80;487;483;3;1;0;0.6;2;0;;;;0;487
@@ -19,3 +18,4 @@
 08/12/2026;67;415;326;89;0;96;21.4;17;0;;;;0;415
 09/12/2026;180;981;749;226;6;80;23.0;64;0;;;;0;981
 10/12/2026;93;402;304;97;1;0;24.1;42;0;;;;0;402
+11/12/2026;0;0;0;0;0;0;0.0;0;0;;;;0;0

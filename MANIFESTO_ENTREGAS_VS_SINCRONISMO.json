@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-10T22:54:48",
+  "gerado_em": "2026-12-10T23:18:16",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,21 +19,21 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 9776,
+    "pares_janela": 9785,
     "pedidos_janela": 1088,
-    "loggers_ares_janela": 9567,
-    "loggers_ares_antes_dedup": 9632,
+    "loggers_ares_janela": 9577,
+    "loggers_ares_antes_dedup": 9642,
     "dedup_dia_logger": 65,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
     "pendentes_janela": 755,
     "cobranca_gru_janela": 53,
-    "sem_embarque_efetiva": 612,
+    "sem_embarque_efetiva": 622,
     "com_embarque_efetiva": 9020,
     "loggers_sem_lastsync": 73,
-    "nao_avaliados": 612,
-    "pedidos_com_agente": 9734,
+    "nao_avaliados": 622,
+    "pedidos_com_agente": 9743,
     "dtbtransporte": {
       "consultados": 1088,
       "mapeados": 1085,
@@ -385,7 +385,7 @@
       "loggers": 535,
       "sincronizados": 415,
       "pendentes": 120,
-      "sem_embarque": 61,
+      "sem_embarque": 71,
       "cobranca_gru": 0,
       "pedidos_pendentes": 20,
       "pct": 22.4,

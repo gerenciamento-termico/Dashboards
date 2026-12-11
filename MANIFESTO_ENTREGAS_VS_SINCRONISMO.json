@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-11T14:33:53",
+  "gerado_em": "2026-12-11T14:48:22",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,12 +27,12 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 719,
+    "pendentes_janela": 720,
     "cobranca_gru_janela": 55,
-    "sem_embarque_efetiva": 535,
-    "com_embarque_efetiva": 9179,
+    "sem_embarque_efetiva": 534,
+    "com_embarque_efetiva": 9180,
     "loggers_sem_lastsync": 69,
-    "nao_avaliados": 535,
+    "nao_avaliados": 534,
     "pedidos_com_agente": 9816,
     "dtbtransporte": {
       "consultados": 1122,
@@ -41,7 +41,7 @@
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 295,
-      "VTCLOG - REC": 58,
+      "VTCLOG - REC": 59,
       "SSA - LUTY LOG": 52,
       "MCP - A A CARVALHO ROCHA ME": 48,
       "THE - AERONEIVA EXPRESS": 42,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 9115,
+      "n_sem_primeiro_sync": 9116,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-11",
       "dia": "11/12",
       "dia_full": "11/12/2026",
-      "pedidos": 25,
-      "loggers": 138,
+      "pedidos": 26,
+      "loggers": 139,
       "sincronizados": 57,
-      "pendentes": 81,
-      "sem_embarque": 1,
+      "pendentes": 82,
+      "sem_embarque": 0,
       "cobranca_gru": 0,
-      "pedidos_pendentes": 11,
-      "pct": 58.7,
+      "pedidos_pendentes": 12,
+      "pct": 59.0,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 138
+      "n_sem_primeiro_sync": 139
     }
   ],
   "erros_validacao": {},

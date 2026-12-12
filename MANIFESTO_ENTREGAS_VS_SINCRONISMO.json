@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-12T09:55:02",
+  "gerado_em": "2026-12-12T10:08:36",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,7 +27,7 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 539,
+    "pendentes_janela": 538,
     "cobranca_gru_janela": 202,
     "sem_embarque_efetiva": 572,
     "com_embarque_efetiva": 9360,
@@ -47,8 +47,8 @@
       "THE - AERONEIVA EXPRESS": 37,
       "PVH - RODOTEC": 37,
       "FOR - NT TRANSPORTE LTDA": 33,
-      "JPA - LIDER CARGAS": 17,
       "POA - GMB TRANSPORTES E LOGISTICA ME": 16,
+      "JPA - LIDER CARGAS": 16,
       "LDB - ND CARGAS LTDA": 15
     },
     "top10_ufs_pendencias": {
@@ -421,12 +421,12 @@
       "dia_full": "11/12/2026",
       "pedidos": 67,
       "loggers": 315,
-      "sincronizados": 203,
-      "pendentes": 100,
+      "sincronizados": 204,
+      "pendentes": 99,
       "sem_embarque": 38,
       "cobranca_gru": 12,
-      "pedidos_pendentes": 27,
-      "pct": 31.7,
+      "pedidos_pendentes": 26,
+      "pct": 31.4,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,

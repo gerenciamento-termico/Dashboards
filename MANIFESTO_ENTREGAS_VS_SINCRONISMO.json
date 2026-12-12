@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-11T23:52:44",
+  "gerado_em": "2026-12-12T00:06:49",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -73,25 +73,6 @@
     }
   },
   "serie_diaria": [
-    {
-      "dia_iso": "2026-11-22",
-      "dia": "22/11",
-      "dia_full": "22/11/2026",
-      "pedidos": 0,
-      "loggers": 0,
-      "sincronizados": 0,
-      "pendentes": 0,
-      "sem_embarque": 0,
-      "cobranca_gru": 0,
-      "pedidos_pendentes": 0,
-      "pct": 0.0,
-      "n_latencia": 0,
-      "media_horas": null,
-      "mediana_horas": null,
-      "p90_horas": null,
-      "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 0
-    },
     {
       "dia_iso": "2026-11-23",
       "dia": "23/11",
@@ -452,6 +433,25 @@
       "p90_horas": null,
       "n_sync_so_gru": 0,
       "n_sem_primeiro_sync": 315
+    },
+    {
+      "dia_iso": "2026-12-12",
+      "dia": "12/12",
+      "dia_full": "12/12/2026",
+      "pedidos": 0,
+      "loggers": 0,
+      "sincronizados": 0,
+      "pendentes": 0,
+      "sem_embarque": 0,
+      "cobranca_gru": 0,
+      "pedidos_pendentes": 0,
+      "pct": 0.0,
+      "n_latencia": 0,
+      "media_horas": null,
+      "mediana_horas": null,
+      "p90_horas": null,
+      "n_sync_so_gru": 0,
+      "n_sem_primeiro_sync": 0
     }
   ],
   "erros_validacao": {},

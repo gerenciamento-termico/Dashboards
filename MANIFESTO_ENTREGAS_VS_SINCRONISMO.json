@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-12T11:43:21",
+  "gerado_em": "2026-12-12T11:56:07",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -27,7 +27,7 @@
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 562,
+    "pendentes_janela": 555,
     "cobranca_gru_janela": 200,
     "sem_embarque_efetiva": 620,
     "com_embarque_efetiva": 9403,
@@ -46,7 +46,7 @@
       "SSA - LUTY LOG": 52,
       "MCP - A A CARVALHO ROCHA ME": 48,
       "THE - AERONEIVA EXPRESS": 37,
-      "PVH - RODOTEC": 37,
+      "PVH - RODOTEC": 30,
       "POA - GMB TRANSPORTES E LOGISTICA ME": 16,
       "LDB - ND CARGAS LTDA": 15,
       "JPA - LIDER CARGAS": 15
@@ -59,8 +59,8 @@
       "AP": 48,
       "RS": 45,
       "PI": 38,
-      "RO": 37,
       "PR": 30,
+      "RO": 30,
       "MG": 21
     },
     "latencia": {
@@ -421,12 +421,12 @@
       "dia_full": "11/12/2026",
       "pedidos": 67,
       "loggers": 315,
-      "sincronizados": 204,
-      "pendentes": 99,
+      "sincronizados": 211,
+      "pendentes": 92,
       "sem_embarque": 38,
       "cobranca_gru": 12,
       "pedidos_pendentes": 26,
-      "pct": 31.4,
+      "pct": 29.2,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,

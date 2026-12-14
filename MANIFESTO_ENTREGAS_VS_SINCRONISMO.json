@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-14T15:07:42",
+  "gerado_em": "2026-12-14T15:22:54",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,25 +19,25 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 9737,
-    "pedidos_janela": 1102,
-    "loggers_ares_janela": 9563,
-    "loggers_ares_antes_dedup": 9626,
+    "pares_janela": 9739,
+    "pedidos_janela": 1104,
+    "loggers_ares_janela": 9565,
+    "loggers_ares_antes_dedup": 9628,
     "dedup_dia_logger": 63,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 515,
+    "pendentes_janela": 516,
     "cobranca_gru_janela": 53,
     "sem_embarque_efetiva": 609,
-    "com_embarque_efetiva": 9017,
+    "com_embarque_efetiva": 9019,
     "loggers_sem_lastsync": 50,
     "nao_avaliados": 609,
-    "pedidos_com_agente": 9695,
+    "pedidos_com_agente": 9697,
     "dtbtransporte": {
-      "consultados": 1102,
-      "mapeados": 1099,
-      "linhas": 1192
+      "consultados": 1104,
+      "mapeados": 1101,
+      "linhas": 1194
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 111,
@@ -47,7 +47,7 @@
       "THE - AERONEIVA EXPRESS": 35,
       "JPA - LIDER CARGAS": 35,
       "PVH - RODOTEC": 23,
-      "LDB - ND CARGAS LTDA": 16,
+      "LDB - ND CARGAS LTDA": 17,
       "MCZ - MCZ EXPRESS SERVICE LTDA": 15,
       "POA - GMB TRANSPORTES E LOGISTICA ME": 14
     },
@@ -59,14 +59,14 @@
       "RS": 43,
       "PI": 36,
       "PB": 36,
-      "PR": 25,
+      "PR": 26,
       "RO": 24,
       "MG": 20
     },
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 8955,
+      "n_sem_primeiro_sync": 8957,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -438,20 +438,20 @@
       "dia_iso": "2026-12-14",
       "dia": "14/12",
       "dia_full": "14/12/2026",
-      "pedidos": 14,
-      "loggers": 19,
-      "sincronizados": 14,
-      "pendentes": 5,
+      "pedidos": 16,
+      "loggers": 21,
+      "sincronizados": 15,
+      "pendentes": 6,
       "sem_embarque": 0,
       "cobranca_gru": 0,
-      "pedidos_pendentes": 5,
-      "pct": 26.3,
+      "pedidos_pendentes": 6,
+      "pct": 28.6,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 19
+      "n_sem_primeiro_sync": 21
     }
   ],
   "erros_validacao": {},

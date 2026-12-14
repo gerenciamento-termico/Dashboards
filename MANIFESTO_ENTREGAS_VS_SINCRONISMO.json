@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-13T23:59:54",
+  "gerado_em": "2026-12-14T00:11:55",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,28 +19,28 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 10084,
-    "pedidos_janela": 1129,
-    "loggers_ares_janela": 9878,
-    "loggers_ares_antes_dedup": 9941,
-    "dedup_dia_logger": 63,
+    "pares_janela": 9572,
+    "pedidos_janela": 1051,
+    "loggers_ares_janela": 9398,
+    "loggers_ares_antes_dedup": 9459,
+    "dedup_dia_logger": 61,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 545,
-    "cobranca_gru_janela": 200,
-    "sem_embarque_efetiva": 582,
-    "com_embarque_efetiva": 9359,
+    "pendentes_janela": 542,
+    "cobranca_gru_janela": 199,
+    "sem_embarque_efetiva": 589,
+    "com_embarque_efetiva": 8870,
     "loggers_sem_lastsync": 63,
-    "nao_avaliados": 582,
-    "pedidos_com_agente": 10042,
+    "nao_avaliados": 589,
+    "pedidos_com_agente": 9530,
     "dtbtransporte": {
-      "consultados": 1129,
-      "mapeados": 1126,
-      "linhas": 1216
+      "consultados": 1051,
+      "mapeados": 1048,
+      "linhas": 1136
     },
     "top10_agentes_pendencias": {
-      "VTCLOG - GRU": 115,
+      "VTCLOG - GRU": 114,
       "VTCLOG - REC": 61,
       "SSA - LUTY LOG": 52,
       "MCP - A A CARVALHO ROCHA ME": 48,
@@ -52,7 +52,7 @@
       "JPA - LIDER CARGAS": 15
     },
     "top10_ufs_pendencias": {
-      "SP": 68,
+      "SP": 67,
       "BA": 63,
       "PE": 60,
       "AP": 48,
@@ -61,37 +61,18 @@
       "RO": 39,
       "PI": 38,
       "PR": 30,
-      "MG": 21
+      "MG": 19
     },
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 9297,
+      "n_sem_primeiro_sync": 8810,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
     }
   },
   "serie_diaria": [
-    {
-      "dia_iso": "2026-11-24",
-      "dia": "24/11",
-      "dia_full": "24/11/2026",
-      "pedidos": 80,
-      "loggers": 487,
-      "sincronizados": 483,
-      "pendentes": 3,
-      "sem_embarque": 0,
-      "cobranca_gru": 1,
-      "pedidos_pendentes": 2,
-      "pct": 0.6,
-      "n_latencia": 0,
-      "media_horas": null,
-      "mediana_horas": null,
-      "p90_horas": null,
-      "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 487
-    },
     {
       "dia_iso": "2026-11-25",
       "dia": "25/11",
@@ -366,7 +347,7 @@
       "loggers": 981,
       "sincronizados": 821,
       "pendentes": 97,
-      "sem_embarque": 60,
+      "sem_embarque": 67,
       "cobranca_gru": 63,
       "pedidos_pendentes": 44,
       "pct": 9.9,
@@ -438,6 +419,25 @@
       "dia_iso": "2026-12-13",
       "dia": "13/12",
       "dia_full": "13/12/2026",
+      "pedidos": 0,
+      "loggers": 0,
+      "sincronizados": 0,
+      "pendentes": 0,
+      "sem_embarque": 0,
+      "cobranca_gru": 0,
+      "pedidos_pendentes": 0,
+      "pct": 0.0,
+      "n_latencia": 0,
+      "media_horas": null,
+      "mediana_horas": null,
+      "p90_horas": null,
+      "n_sync_so_gru": 0,
+      "n_sem_primeiro_sync": 0
+    },
+    {
+      "dia_iso": "2026-12-14",
+      "dia": "14/12",
+      "dia_full": "14/12/2026",
       "pedidos": 0,
       "loggers": 0,
       "sincronizados": 0,

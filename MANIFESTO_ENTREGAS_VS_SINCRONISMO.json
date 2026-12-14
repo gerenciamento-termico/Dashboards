@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-14T07:59:06",
+  "gerado_em": "2026-12-14T08:13:32",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,30 +19,30 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 9592,
-    "pedidos_janela": 1053,
-    "loggers_ares_janela": 9419,
-    "loggers_ares_antes_dedup": 9481,
+    "pares_janela": 9609,
+    "pedidos_janela": 1055,
+    "loggers_ares_janela": 9436,
+    "loggers_ares_antes_dedup": 9498,
     "dedup_dia_logger": 62,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 534,
+    "pendentes_janela": 535,
     "cobranca_gru_janela": 190,
-    "sem_embarque_efetiva": 609,
-    "com_embarque_efetiva": 8872,
+    "sem_embarque_efetiva": 610,
+    "com_embarque_efetiva": 8888,
     "loggers_sem_lastsync": 63,
-    "nao_avaliados": 609,
-    "pedidos_com_agente": 9550,
+    "nao_avaliados": 610,
+    "pedidos_com_agente": 9567,
     "dtbtransporte": {
-      "consultados": 1053,
-      "mapeados": 1050,
-      "linhas": 1143
+      "consultados": 1055,
+      "mapeados": 1052,
+      "linhas": 1145
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 116,
       "VTCLOG - REC": 61,
-      "SSA - LUTY LOG": 52,
+      "SSA - LUTY LOG": 53,
       "MCP - A A CARVALHO ROCHA ME": 48,
       "PVH - RODOTEC": 39,
       "THE - AERONEIVA EXPRESS": 37,
@@ -53,7 +53,7 @@
     },
     "top10_ufs_pendencias": {
       "SP": 69,
-      "BA": 63,
+      "BA": 64,
       "PE": 60,
       "AP": 48,
       "RS": 45,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 8811,
+      "n_sem_primeiro_sync": 8827,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -381,20 +381,20 @@
       "dia_iso": "2026-12-11",
       "dia": "11/12",
       "dia_full": "11/12/2026",
-      "pedidos": 67,
-      "loggers": 315,
-      "sincronizados": 212,
-      "pendentes": 91,
-      "sem_embarque": 0,
+      "pedidos": 68,
+      "loggers": 331,
+      "sincronizados": 227,
+      "pendentes": 92,
+      "sem_embarque": 1,
       "cobranca_gru": 12,
-      "pedidos_pendentes": 26,
-      "pct": 28.9,
+      "pedidos_pendentes": 27,
+      "pct": 27.8,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 315
+      "n_sem_primeiro_sync": 331
     },
     {
       "dia_iso": "2026-12-12",

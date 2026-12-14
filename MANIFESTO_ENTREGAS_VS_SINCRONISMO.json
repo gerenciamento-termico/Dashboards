@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-14T12:50:21",
+  "gerado_em": "2026-12-14T13:05:09",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -28,7 +28,7 @@
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
     "pendentes_janela": 527,
-    "cobranca_gru_janela": 90,
+    "cobranca_gru_janela": 88,
     "sem_embarque_efetiva": 609,
     "com_embarque_efetiva": 9003,
     "loggers_sem_lastsync": 54,
@@ -307,10 +307,10 @@
       "dia_full": "07/12/2026",
       "pedidos": 62,
       "loggers": 536,
-      "sincronizados": 500,
+      "sincronizados": 502,
       "pendentes": 22,
       "sem_embarque": 3,
-      "cobranca_gru": 14,
+      "cobranca_gru": 12,
       "pedidos_pendentes": 12,
       "pct": 4.1,
       "n_latencia": 0,

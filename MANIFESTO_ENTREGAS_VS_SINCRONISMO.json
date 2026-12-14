@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-14T07:08:20",
+  "gerado_em": "2026-12-14T07:20:45",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -19,28 +19,28 @@
     "ocultos_operacao": "pedido+logger+dia em ocultos_operacao_entregas_vs.json sai da cobranca, da serie e do tempo. Nao muda regra. Aba Erros operacionais"
   },
   "contagens": {
-    "pares_janela": 9590,
-    "pedidos_janela": 1051,
-    "loggers_ares_janela": 9417,
-    "loggers_ares_antes_dedup": 9479,
+    "pares_janela": 9592,
+    "pedidos_janela": 1053,
+    "loggers_ares_janela": 9419,
+    "loggers_ares_antes_dedup": 9481,
     "dedup_dia_logger": 62,
     "ocultos_operacao": 0,
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
-    "pendentes_janela": 542,
+    "pendentes_janela": 544,
     "cobranca_gru_janela": 197,
     "sem_embarque_efetiva": 609,
-    "com_embarque_efetiva": 8870,
+    "com_embarque_efetiva": 8872,
     "loggers_sem_lastsync": 63,
     "nao_avaliados": 609,
-    "pedidos_com_agente": 9548,
+    "pedidos_com_agente": 9550,
     "dtbtransporte": {
-      "consultados": 1051,
-      "mapeados": 1048,
-      "linhas": 1141
+      "consultados": 1053,
+      "mapeados": 1050,
+      "linhas": 1143
     },
     "top10_agentes_pendencias": {
-      "VTCLOG - GRU": 114,
+      "VTCLOG - GRU": 116,
       "VTCLOG - REC": 61,
       "SSA - LUTY LOG": 52,
       "MCP - A A CARVALHO ROCHA ME": 48,
@@ -52,7 +52,7 @@
       "JPA - LIDER CARGAS": 15
     },
     "top10_ufs_pendencias": {
-      "SP": 67,
+      "SP": 69,
       "BA": 63,
       "PE": 60,
       "AP": 48,
@@ -66,7 +66,7 @@
     "latencia": {
       "n_agente": 0,
       "n_so_gru": 0,
-      "n_sem_primeiro_sync": 8809,
+      "n_sem_primeiro_sync": 8811,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null
@@ -400,20 +400,20 @@
       "dia_iso": "2026-12-12",
       "dia": "12/12",
       "dia_full": "12/12/2026",
-      "pedidos": 9,
-      "loggers": 111,
+      "pedidos": 11,
+      "loggers": 113,
       "sincronizados": 91,
-      "pendentes": 19,
+      "pendentes": 21,
       "sem_embarque": 48,
       "cobranca_gru": 1,
-      "pedidos_pendentes": 4,
-      "pct": 17.1,
+      "pedidos_pendentes": 6,
+      "pct": 18.6,
       "n_latencia": 0,
       "media_horas": null,
       "mediana_horas": null,
       "p90_horas": null,
       "n_sync_so_gru": 0,
-      "n_sem_primeiro_sync": 111
+      "n_sem_primeiro_sync": 113
     },
     {
       "dia_iso": "2026-12-13",

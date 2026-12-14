@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-14T06:55:27",
+  "gerado_em": "2026-12-14T07:08:20",
   "status": "VALIDADO",
   "janela_dias": 20,
   "regras": {
@@ -28,7 +28,7 @@
     "ocultos_lista": 227,
     "ocultos_ausentes": 227,
     "pendentes_janela": 542,
-    "cobranca_gru_janela": 199,
+    "cobranca_gru_janela": 197,
     "sem_embarque_efetiva": 609,
     "com_embarque_efetiva": 8870,
     "loggers_sem_lastsync": 63,
@@ -37,7 +37,7 @@
     "dtbtransporte": {
       "consultados": 1051,
       "mapeados": 1048,
-      "linhas": 1138
+      "linhas": 1141
     },
     "top10_agentes_pendencias": {
       "VTCLOG - GRU": 114,
@@ -345,10 +345,10 @@
       "dia_full": "09/12/2026",
       "pedidos": 180,
       "loggers": 981,
-      "sincronizados": 821,
+      "sincronizados": 823,
       "pendentes": 97,
       "sem_embarque": 67,
-      "cobranca_gru": 63,
+      "cobranca_gru": 61,
       "pedidos_pendentes": 44,
       "pct": 9.9,
       "n_latencia": 0,

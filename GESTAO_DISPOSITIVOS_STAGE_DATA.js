@@ -1,6 +1,6 @@
 window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
   "fonte": "VTC STAGE (vtc_stage.documentos)",
-  "geradoEm": "17/12/2026 08:10:24",
+  "geradoEm": "17/12/2026 08:27:05",
   "summary": {
     "ARES": {
       "totalEstoque": null,
@@ -30,16 +30,16 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
     },
     "SENSOR VTC": {
       "totalEstoque": null,
-      "loggersTransito": 536,
-      "loggersEntregues": 6824,
-      "loggersRetornados": 2206,
-      "registrosEntregas": 153768,
+      "loggersTransito": 535,
+      "loggersEntregues": 6825,
+      "loggersRetornados": 2230,
+      "registrosEntregas": 153790,
       "registrosEstoque": 0,
       "semStatus": 0,
       "semData": 0,
       "estoqueSemQuantidade": 0,
-      "ultimaAtualizacao": "17/12/2026 04:54:17",
-      "totalRegistros": 153768
+      "ultimaAtualizacao": "17/12/2026 08:24:17",
+      "totalRegistros": 153790
     },
     "SHIELD": {
       "totalEstoque": null,
@@ -69,32 +69,32 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
     },
     "ALL": {
       "totalEstoque": null,
-      "loggersTransito": 536,
-      "loggersEntregues": 6824,
-      "loggersRetornados": 2206,
-      "registrosEntregas": 160705,
+      "loggersTransito": 535,
+      "loggersEntregues": 6825,
+      "loggersRetornados": 2230,
+      "registrosEntregas": 160727,
       "registrosEstoque": 0,
       "semStatus": 0,
       "semData": 0,
       "estoqueSemQuantidade": 0,
-      "ultimaAtualizacao": "17/12/2026 04:54:17",
-      "totalRegistros": 160705
+      "ultimaAtualizacao": "17/12/2026 08:24:17",
+      "totalRegistros": 160727
     }
   },
   "fonteRetorno": "dtbPortal public.tbddataloggerhistoricos + vwtipos + tbdcaddataloggerdestinos + tbdcaddataloggerfinalidades + tbdcaddataloggers",
   "operacionalEstoqueFonte": "ESTOQUE_DATALOGGERS.html :: const STATES",
   "operacionalEstoque": {
     "ALL": {
-      "aptoUso": 330,
+      "aptoUso": 312,
       "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
+      "embAguardandoExpedicao": 1025,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
           "QUALIDADE",
           "TRANSPORTE",
-          "ESTOQUE - CAMPINAS",
           "CF - Apto ao Uso",
+          "ESTOQUE - CAMPINAS",
           "ESTOQUE - GRU",
           "CALIBRAÇÃO",
           "RETORNANDO - GRU",
@@ -107,31 +107,31 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           157,
           170,
           205,
+          327,
           332,
-          345,
-          435,
+          461,
           689,
-          799,
+          797,
           991,
-          1167,
-          4012,
+          1185,
+          3988,
           6997
         ]
       },
       "ultimaAtualizacao": "17/12/2026 08:43"
     },
     "ARES": {
-      "aptoUso": 330,
+      "aptoUso": 312,
       "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
+      "embAguardandoExpedicao": 1025,
       "status": {
         "labels": [
-          "ESTOQUE - GRU",
           "ESTOQUE - BSB",
+          "ESTOQUE - GRU",
           "QUALIDADE",
           "TRANSPORTE",
-          "ESTOQUE - CAMPINAS",
           "CF - Apto ao Uso",
+          "ESTOQUE - CAMPINAS",
           "CALIBRAÇÃO",
           "RETORNANDO - GRU",
           "MANUTENÇÃO",
@@ -140,17 +140,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "Sem Mapeamento"
         ],
         "values": [
-          132,
           146,
+          158,
           170,
           205,
+          323,
           332,
-          341,
           689,
-          799,
+          797,
           858,
-          1167,
-          3986,
+          1185,
+          3962,
           4003
         ]
       },
@@ -235,17 +235,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
       "ultimaAtualizacao": "09/12/2026 13:19"
     },
     "ARES|ARES COM SONDA": {
-      "aptoUso": 330,
+      "aptoUso": 312,
       "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
+      "embAguardandoExpedicao": 1025,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
           "QUALIDADE",
           "TRANSPORTE",
           "ESTOQUE - GRU",
-          "ESTOQUE - CAMPINAS",
           "CF - Apto ao Uso",
+          "ESTOQUE - CAMPINAS",
           "CALIBRAÇÃO",
           "RETORNANDO - GRU",
           "MANUTENÇÃO",
@@ -257,31 +257,31 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           146,
           170,
           205,
-          211,
+          237,
+          323,
           332,
-          341,
           689,
-          799,
+          797,
           990,
-          1167,
-          4008,
+          1185,
+          3984,
           4669
         ]
       },
       "ultimaAtualizacao": "17/12/2026 08:43"
     },
     "ARES|SENSOR VTC": {
-      "aptoUso": 330,
+      "aptoUso": 312,
       "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
+      "embAguardandoExpedicao": 1025,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
           "QUALIDADE",
           "TRANSPORTE",
-          "ESTOQUE - GRU",
-          "ESTOQUE - CAMPINAS",
           "CF - Apto ao Uso",
+          "ESTOQUE - CAMPINAS",
+          "ESTOQUE - GRU",
           "CALIBRAÇÃO",
           "RETORNANDO - GRU",
           "MANUTENÇÃO",
@@ -293,31 +293,31 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           146,
           170,
           205,
-          312,
+          323,
           332,
-          341,
+          338,
           689,
-          799,
+          797,
           858,
-          1167,
-          3990,
+          1185,
+          3966,
           4332
         ]
       },
       "ultimaAtualizacao": "17/12/2026 08:43"
     },
     "ARES|SHIELD": {
-      "aptoUso": 330,
+      "aptoUso": 312,
       "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
+      "embAguardandoExpedicao": 1025,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
-          "ESTOQUE - GRU",
           "QUALIDADE",
+          "ESTOQUE - GRU",
           "TRANSPORTE",
-          "ESTOQUE - CAMPINAS",
           "CF - Apto ao Uso",
+          "ESTOQUE - CAMPINAS",
           "CALIBRAÇÃO",
           "RETORNANDO - GRU",
           "MANUTENÇÃO",
@@ -327,33 +327,33 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
         ],
         "values": [
           157,
-          165,
           170,
+          191,
           205,
+          327,
           332,
-          345,
           689,
-          799,
+          797,
           859,
-          1167,
-          3986,
+          1185,
+          3962,
           4113
         ]
       },
       "ultimaAtualizacao": "17/12/2026 08:43"
     },
     "ARES|SYOS": {
-      "aptoUso": 330,
+      "aptoUso": 312,
       "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
+      "embAguardandoExpedicao": 1025,
       "status": {
         "labels": [
-          "ESTOQUE - GRU",
           "ESTOQUE - BSB",
+          "ESTOQUE - GRU",
           "QUALIDADE",
           "TRANSPORTE",
-          "ESTOQUE - CAMPINAS",
           "CF - Apto ao Uso",
+          "ESTOQUE - CAMPINAS",
           "CALIBRAÇÃO",
           "RETORNANDO - GRU",
           "MANUTENÇÃO",
@@ -362,17 +362,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "Sem Mapeamento"
         ],
         "values": [
-          143,
           146,
+          169,
           170,
           205,
+          323,
           332,
-          341,
           689,
-          799,
+          797,
           858,
-          1167,
-          3986,
+          1185,
+          3962,
           5892
         ]
       },
@@ -513,161 +513,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
       "ultimaAtualizacao": "15/12/2026 17:13"
     },
     "ARES|ARES COM SONDA|SENSOR VTC": {
-      "aptoUso": 330,
+      "aptoUso": 312,
       "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
+      "embAguardandoExpedicao": 1025,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
           "QUALIDADE",
           "TRANSPORTE",
-          "ESTOQUE - CAMPINAS",
           "CF - Apto ao Uso",
-          "ESTOQUE - GRU",
-          "CALIBRAÇÃO",
-          "RETORNANDO - GRU",
-          "MANUTENÇÃO",
-          "CÂMARA FRIA",
-          "AGENTE",
-          "Sem Mapeamento"
-        ],
-        "values": [
-          146,
-          170,
-          205,
-          332,
-          341,
-          391,
-          689,
-          799,
-          990,
-          1167,
-          4012,
-          4998
-        ]
-      },
-      "ultimaAtualizacao": "17/12/2026 08:43"
-    },
-    "ARES|ARES COM SONDA|SHIELD": {
-      "aptoUso": 330,
-      "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
-      "status": {
-        "labels": [
-          "ESTOQUE - BSB",
-          "QUALIDADE",
-          "TRANSPORTE",
-          "ESTOQUE - GRU",
           "ESTOQUE - CAMPINAS",
-          "CF - Apto ao Uso",
-          "CALIBRAÇÃO",
-          "RETORNANDO - GRU",
-          "MANUTENÇÃO",
-          "CÂMARA FRIA",
-          "AGENTE",
-          "Sem Mapeamento"
-        ],
-        "values": [
-          157,
-          170,
-          205,
-          244,
-          332,
-          345,
-          689,
-          799,
-          991,
-          1167,
-          4008,
-          4779
-        ]
-      },
-      "ultimaAtualizacao": "17/12/2026 08:43"
-    },
-    "ARES|ARES COM SONDA|SYOS": {
-      "aptoUso": 330,
-      "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
-      "status": {
-        "labels": [
-          "ESTOQUE - BSB",
-          "QUALIDADE",
-          "TRANSPORTE",
           "ESTOQUE - GRU",
-          "ESTOQUE - CAMPINAS",
-          "CF - Apto ao Uso",
-          "CALIBRAÇÃO",
-          "RETORNANDO - GRU",
-          "MANUTENÇÃO",
-          "CÂMARA FRIA",
-          "AGENTE",
-          "Sem Mapeamento"
-        ],
-        "values": [
-          146,
-          170,
-          205,
-          222,
-          332,
-          341,
-          689,
-          799,
-          990,
-          1167,
-          4008,
-          6558
-        ]
-      },
-      "ultimaAtualizacao": "17/12/2026 08:43"
-    },
-    "ARES|SENSOR VTC|SHIELD": {
-      "aptoUso": 330,
-      "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
-      "status": {
-        "labels": [
-          "ESTOQUE - BSB",
-          "QUALIDADE",
-          "TRANSPORTE",
-          "ESTOQUE - CAMPINAS",
-          "CF - Apto ao Uso",
-          "ESTOQUE - GRU",
-          "CALIBRAÇÃO",
-          "RETORNANDO - GRU",
-          "MANUTENÇÃO",
-          "CÂMARA FRIA",
-          "AGENTE",
-          "Sem Mapeamento"
-        ],
-        "values": [
-          157,
-          170,
-          205,
-          332,
-          345,
-          345,
-          689,
-          799,
-          859,
-          1167,
-          3990,
-          4442
-        ]
-      },
-      "ultimaAtualizacao": "17/12/2026 08:43"
-    },
-    "ARES|SENSOR VTC|SYOS": {
-      "aptoUso": 330,
-      "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
-      "status": {
-        "labels": [
-          "ESTOQUE - BSB",
-          "QUALIDADE",
-          "TRANSPORTE",
-          "ESTOQUE - GRU",
-          "ESTOQUE - CAMPINAS",
-          "CF - Apto ao Uso",
           "CALIBRAÇÃO",
           "RETORNANDO - GRU",
           "MANUTENÇÃO",
@@ -681,29 +537,29 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           205,
           323,
           332,
-          341,
+          417,
           689,
-          799,
-          858,
-          1167,
-          3990,
-          6221
+          797,
+          990,
+          1185,
+          3988,
+          4998
         ]
       },
       "ultimaAtualizacao": "17/12/2026 08:43"
     },
-    "ARES|SHIELD|SYOS": {
-      "aptoUso": 330,
+    "ARES|ARES COM SONDA|SHIELD": {
+      "aptoUso": 312,
       "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
+      "embAguardandoExpedicao": 1025,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
           "QUALIDADE",
-          "ESTOQUE - GRU",
           "TRANSPORTE",
-          "ESTOQUE - CAMPINAS",
+          "ESTOQUE - GRU",
           "CF - Apto ao Uso",
+          "ESTOQUE - CAMPINAS",
           "CALIBRAÇÃO",
           "RETORNANDO - GRU",
           "MANUTENÇÃO",
@@ -714,15 +570,159 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
         "values": [
           157,
           170,
-          176,
           205,
+          270,
+          327,
           332,
-          345,
           689,
-          799,
+          797,
+          991,
+          1185,
+          3984,
+          4779
+        ]
+      },
+      "ultimaAtualizacao": "17/12/2026 08:43"
+    },
+    "ARES|ARES COM SONDA|SYOS": {
+      "aptoUso": 312,
+      "aguardandoRecebimento": 5,
+      "embAguardandoExpedicao": 1025,
+      "status": {
+        "labels": [
+          "ESTOQUE - BSB",
+          "QUALIDADE",
+          "TRANSPORTE",
+          "ESTOQUE - GRU",
+          "CF - Apto ao Uso",
+          "ESTOQUE - CAMPINAS",
+          "CALIBRAÇÃO",
+          "RETORNANDO - GRU",
+          "MANUTENÇÃO",
+          "CÂMARA FRIA",
+          "AGENTE",
+          "Sem Mapeamento"
+        ],
+        "values": [
+          146,
+          170,
+          205,
+          248,
+          323,
+          332,
+          689,
+          797,
+          990,
+          1185,
+          3984,
+          6558
+        ]
+      },
+      "ultimaAtualizacao": "17/12/2026 08:43"
+    },
+    "ARES|SENSOR VTC|SHIELD": {
+      "aptoUso": 312,
+      "aguardandoRecebimento": 5,
+      "embAguardandoExpedicao": 1025,
+      "status": {
+        "labels": [
+          "ESTOQUE - BSB",
+          "QUALIDADE",
+          "TRANSPORTE",
+          "CF - Apto ao Uso",
+          "ESTOQUE - CAMPINAS",
+          "ESTOQUE - GRU",
+          "CALIBRAÇÃO",
+          "RETORNANDO - GRU",
+          "MANUTENÇÃO",
+          "CÂMARA FRIA",
+          "AGENTE",
+          "Sem Mapeamento"
+        ],
+        "values": [
+          157,
+          170,
+          205,
+          327,
+          332,
+          371,
+          689,
+          797,
           859,
-          1167,
-          3986,
+          1185,
+          3966,
+          4442
+        ]
+      },
+      "ultimaAtualizacao": "17/12/2026 08:43"
+    },
+    "ARES|SENSOR VTC|SYOS": {
+      "aptoUso": 312,
+      "aguardandoRecebimento": 5,
+      "embAguardandoExpedicao": 1025,
+      "status": {
+        "labels": [
+          "ESTOQUE - BSB",
+          "QUALIDADE",
+          "TRANSPORTE",
+          "CF - Apto ao Uso",
+          "ESTOQUE - CAMPINAS",
+          "ESTOQUE - GRU",
+          "CALIBRAÇÃO",
+          "RETORNANDO - GRU",
+          "MANUTENÇÃO",
+          "CÂMARA FRIA",
+          "AGENTE",
+          "Sem Mapeamento"
+        ],
+        "values": [
+          146,
+          170,
+          205,
+          323,
+          332,
+          349,
+          689,
+          797,
+          858,
+          1185,
+          3966,
+          6221
+        ]
+      },
+      "ultimaAtualizacao": "17/12/2026 08:43"
+    },
+    "ARES|SHIELD|SYOS": {
+      "aptoUso": 312,
+      "aguardandoRecebimento": 5,
+      "embAguardandoExpedicao": 1025,
+      "status": {
+        "labels": [
+          "ESTOQUE - BSB",
+          "QUALIDADE",
+          "ESTOQUE - GRU",
+          "TRANSPORTE",
+          "CF - Apto ao Uso",
+          "ESTOQUE - CAMPINAS",
+          "CALIBRAÇÃO",
+          "RETORNANDO - GRU",
+          "MANUTENÇÃO",
+          "CÂMARA FRIA",
+          "AGENTE",
+          "Sem Mapeamento"
+        ],
+        "values": [
+          157,
+          170,
+          202,
+          205,
+          327,
+          332,
+          689,
+          797,
+          859,
+          1185,
+          3962,
           6002
         ]
       },
@@ -827,16 +827,16 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
       "ultimaAtualizacao": "15/12/2026 17:13"
     },
     "ARES|ARES COM SONDA|SENSOR VTC|SHIELD": {
-      "aptoUso": 330,
+      "aptoUso": 312,
       "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
+      "embAguardandoExpedicao": 1025,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
           "QUALIDADE",
           "TRANSPORTE",
-          "ESTOQUE - CAMPINAS",
           "CF - Apto ao Uso",
+          "ESTOQUE - CAMPINAS",
           "ESTOQUE - GRU",
           "CALIBRAÇÃO",
           "RETORNANDO - GRU",
@@ -849,30 +849,30 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           157,
           170,
           205,
+          327,
           332,
-          345,
-          424,
+          450,
           689,
-          799,
+          797,
           991,
-          1167,
-          4012,
+          1185,
+          3988,
           5108
         ]
       },
       "ultimaAtualizacao": "17/12/2026 08:43"
     },
     "ARES|ARES COM SONDA|SENSOR VTC|SYOS": {
-      "aptoUso": 330,
+      "aptoUso": 312,
       "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
+      "embAguardandoExpedicao": 1025,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
           "QUALIDADE",
           "TRANSPORTE",
-          "ESTOQUE - CAMPINAS",
           "CF - Apto ao Uso",
+          "ESTOQUE - CAMPINAS",
           "ESTOQUE - GRU",
           "CALIBRAÇÃO",
           "RETORNANDO - GRU",
@@ -885,31 +885,31 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           146,
           170,
           205,
+          323,
           332,
-          341,
-          402,
+          428,
           689,
-          799,
+          797,
           990,
-          1167,
-          4012,
+          1185,
+          3988,
           6887
         ]
       },
       "ultimaAtualizacao": "17/12/2026 08:43"
     },
     "ARES|ARES COM SONDA|SHIELD|SYOS": {
-      "aptoUso": 330,
+      "aptoUso": 312,
       "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
+      "embAguardandoExpedicao": 1025,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
           "QUALIDADE",
           "TRANSPORTE",
           "ESTOQUE - GRU",
-          "ESTOQUE - CAMPINAS",
           "CF - Apto ao Uso",
+          "ESTOQUE - CAMPINAS",
           "CALIBRAÇÃO",
           "RETORNANDO - GRU",
           "MANUTENÇÃO",
@@ -921,30 +921,30 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           157,
           170,
           205,
-          255,
+          281,
+          327,
           332,
-          345,
           689,
-          799,
+          797,
           991,
-          1167,
-          4008,
+          1185,
+          3984,
           6668
         ]
       },
       "ultimaAtualizacao": "17/12/2026 08:43"
     },
     "ARES|SENSOR VTC|SHIELD|SYOS": {
-      "aptoUso": 330,
+      "aptoUso": 312,
       "aguardandoRecebimento": 5,
-      "embAguardandoExpedicao": 1007,
+      "embAguardandoExpedicao": 1025,
       "status": {
         "labels": [
           "ESTOQUE - BSB",
           "QUALIDADE",
           "TRANSPORTE",
-          "ESTOQUE - CAMPINAS",
           "CF - Apto ao Uso",
+          "ESTOQUE - CAMPINAS",
           "ESTOQUE - GRU",
           "CALIBRAÇÃO",
           "RETORNANDO - GRU",
@@ -957,14 +957,14 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           157,
           170,
           205,
+          327,
           332,
-          345,
-          356,
+          382,
           689,
-          799,
+          797,
           859,
-          1167,
-          3990,
+          1185,
+          3966,
           6331
         ]
       },

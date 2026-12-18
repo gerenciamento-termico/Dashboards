@@ -1,6 +1,6 @@
 window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
   "fonte": "VTC STAGE (vtc_stage.documentos)",
-  "geradoEm": "18/12/2026 08:21:38",
+  "geradoEm": "18/12/2026 08:37:12",
   "summary": {
     "ARES": {
       "totalEstoque": null,
@@ -176,7 +176,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           666
         ]
       },
-      "ultimaAtualizacao": "15/12/2026 12:48"
+      "ultimaAtualizacao": "18/12/2026 08:26"
     },
     "SENSOR VTC": {
       "aptoUso": 0,
@@ -398,7 +398,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           995
         ]
       },
-      "ultimaAtualizacao": "15/12/2026 12:48"
+      "ultimaAtualizacao": "18/12/2026 08:26"
     },
     "ARES COM SONDA|SHIELD": {
       "aptoUso": 0,
@@ -424,7 +424,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           776
         ]
       },
-      "ultimaAtualizacao": "15/12/2026 17:13"
+      "ultimaAtualizacao": "18/12/2026 08:26"
     },
     "ARES COM SONDA|SYOS": {
       "aptoUso": 0,
@@ -446,7 +446,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           2555
         ]
       },
-      "ultimaAtualizacao": "15/12/2026 12:48"
+      "ultimaAtualizacao": "18/12/2026 08:26"
     },
     "SENSOR VTC|SHIELD": {
       "aptoUso": 0,
@@ -752,7 +752,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           1105
         ]
       },
-      "ultimaAtualizacao": "15/12/2026 17:13"
+      "ultimaAtualizacao": "18/12/2026 08:26"
     },
     "ARES COM SONDA|SENSOR VTC|SYOS": {
       "aptoUso": 0,
@@ -774,7 +774,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           2884
         ]
       },
-      "ultimaAtualizacao": "15/12/2026 12:48"
+      "ultimaAtualizacao": "18/12/2026 08:26"
     },
     "ARES COM SONDA|SHIELD|SYOS": {
       "aptoUso": 0,
@@ -800,7 +800,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           2665
         ]
       },
-      "ultimaAtualizacao": "15/12/2026 17:13"
+      "ultimaAtualizacao": "18/12/2026 08:26"
     },
     "SENSOR VTC|SHIELD|SYOS": {
       "aptoUso": 0,
@@ -994,7 +994,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           2994
         ]
       },
-      "ultimaAtualizacao": "15/12/2026 17:13"
+      "ultimaAtualizacao": "18/12/2026 08:26"
     }
   },
   "alertas": [

@@ -1,6 +1,6 @@
 window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
   "fonte": "VTC STAGE (vtc_stage.documentos)",
-  "geradoEm": "18/12/2026 10:55:32",
+  "geradoEm": "18/12/2026 11:11:45",
   "summary": {
     "ARES": {
       "totalEstoque": null,
@@ -30,9 +30,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
     },
     "SENSOR VTC": {
       "totalEstoque": null,
-      "loggersTransito": 380,
-      "loggersEntregues": 6737,
-      "loggersRetornados": 2385,
+      "loggersTransito": 377,
+      "loggersEntregues": 6738,
+      "loggersRetornados": 2440,
       "registrosEntregas": 153959,
       "registrosEstoque": 0,
       "semStatus": 0,
@@ -69,9 +69,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
     },
     "ALL": {
       "totalEstoque": null,
-      "loggersTransito": 380,
-      "loggersEntregues": 6737,
-      "loggersRetornados": 2385,
+      "loggersTransito": 377,
+      "loggersEntregues": 6738,
+      "loggersRetornados": 2440,
       "registrosEntregas": 160896,
       "registrosEstoque": 0,
       "semStatus": 0,
@@ -107,15 +107,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           154,
           170,
-          210,
+          209,
           332,
           689,
           743,
-          809,
+          954,
           993,
           1444,
           3582,
-          7125
+          6981
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"
@@ -143,15 +143,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           146,
           170,
-          210,
+          209,
           332,
-          503,
+          648,
           689,
           743,
           860,
           1444,
           3556,
-          4131
+          3987
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"
@@ -245,8 +245,8 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "QUALIDADE",
           "TRANSPORTE",
           "ESTOQUE - CAMPINAS",
-          "ESTOQUE - GRU",
           "CALIBRAÇÃO",
+          "ESTOQUE - GRU",
           "RETORNANDO - GRU",
           "MANUTENÇÃO",
           "CÂMARA FRIA",
@@ -257,15 +257,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           146,
           170,
-          210,
+          209,
           332,
-          582,
           689,
+          727,
           743,
           992,
           1444,
           3578,
-          4797
+          4653
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"
@@ -281,9 +281,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "QUALIDADE",
           "TRANSPORTE",
           "ESTOQUE - CAMPINAS",
-          "ESTOQUE - GRU",
           "CALIBRAÇÃO",
           "RETORNANDO - GRU",
+          "ESTOQUE - GRU",
           "MANUTENÇÃO",
           "CÂMARA FRIA",
           "AGENTE",
@@ -293,15 +293,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           146,
           170,
-          210,
+          209,
           332,
-          683,
           689,
           743,
+          828,
           860,
           1444,
           3560,
-          4460
+          4316
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"
@@ -329,15 +329,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           154,
           170,
-          210,
+          209,
           332,
-          539,
+          684,
           689,
           743,
           861,
           1444,
           3556,
-          4241
+          4097
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"
@@ -365,15 +365,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           146,
           170,
-          210,
+          209,
           332,
-          514,
+          659,
           689,
           743,
           860,
           1444,
           3556,
-          6020
+          5876
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"
@@ -535,15 +535,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           146,
           170,
-          210,
+          209,
           332,
           689,
           743,
-          762,
+          907,
           992,
           1444,
           3582,
-          5126
+          4982
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"
@@ -559,9 +559,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "QUALIDADE",
           "TRANSPORTE",
           "ESTOQUE - CAMPINAS",
-          "ESTOQUE - GRU",
           "CALIBRAÇÃO",
           "RETORNANDO - GRU",
+          "ESTOQUE - GRU",
           "MANUTENÇÃO",
           "CÂMARA FRIA",
           "AGENTE",
@@ -571,15 +571,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           154,
           170,
-          210,
+          209,
           332,
-          618,
           689,
           743,
+          763,
           993,
           1444,
           3578,
-          4907
+          4763
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"
@@ -595,8 +595,8 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "QUALIDADE",
           "TRANSPORTE",
           "ESTOQUE - CAMPINAS",
-          "ESTOQUE - GRU",
           "CALIBRAÇÃO",
+          "ESTOQUE - GRU",
           "RETORNANDO - GRU",
           "MANUTENÇÃO",
           "CÂMARA FRIA",
@@ -607,15 +607,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           146,
           170,
-          210,
+          209,
           332,
-          593,
           689,
+          738,
           743,
           992,
           1444,
           3578,
-          6686
+          6542
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"
@@ -632,9 +632,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "TRANSPORTE",
           "ESTOQUE - CAMPINAS",
           "CALIBRAÇÃO",
-          "ESTOQUE - GRU",
           "RETORNANDO - GRU",
           "MANUTENÇÃO",
+          "ESTOQUE - GRU",
           "CÂMARA FRIA",
           "AGENTE",
           "Sem Mapeamento"
@@ -643,15 +643,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           154,
           170,
-          210,
+          209,
           332,
           689,
-          719,
           743,
           861,
+          864,
           1444,
           3560,
-          4570
+          4426
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"
@@ -668,8 +668,8 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "TRANSPORTE",
           "ESTOQUE - CAMPINAS",
           "CALIBRAÇÃO",
-          "ESTOQUE - GRU",
           "RETORNANDO - GRU",
+          "ESTOQUE - GRU",
           "MANUTENÇÃO",
           "CÂMARA FRIA",
           "AGENTE",
@@ -679,15 +679,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           146,
           170,
-          210,
+          209,
           332,
           689,
-          694,
           743,
+          839,
           860,
           1444,
           3560,
-          6349
+          6205
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"
@@ -703,8 +703,8 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "QUALIDADE",
           "TRANSPORTE",
           "ESTOQUE - CAMPINAS",
-          "ESTOQUE - GRU",
           "CALIBRAÇÃO",
+          "ESTOQUE - GRU",
           "RETORNANDO - GRU",
           "MANUTENÇÃO",
           "CÂMARA FRIA",
@@ -715,15 +715,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           154,
           170,
-          210,
+          209,
           332,
-          550,
           689,
+          695,
           743,
           861,
           1444,
           3556,
-          6130
+          5986
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"
@@ -849,15 +849,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           154,
           170,
-          210,
+          209,
           332,
           689,
           743,
-          798,
+          943,
           993,
           1444,
           3582,
-          5236
+          5092
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"
@@ -885,15 +885,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           146,
           170,
-          210,
+          209,
           332,
           689,
           743,
-          773,
+          918,
           992,
           1444,
           3582,
-          7015
+          6871
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"
@@ -909,9 +909,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "QUALIDADE",
           "TRANSPORTE",
           "ESTOQUE - CAMPINAS",
-          "ESTOQUE - GRU",
           "CALIBRAÇÃO",
           "RETORNANDO - GRU",
+          "ESTOQUE - GRU",
           "MANUTENÇÃO",
           "CÂMARA FRIA",
           "AGENTE",
@@ -921,15 +921,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           154,
           170,
-          210,
+          209,
           332,
-          629,
           689,
           743,
+          774,
           993,
           1444,
           3578,
-          6796
+          6652
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"
@@ -946,9 +946,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           "TRANSPORTE",
           "ESTOQUE - CAMPINAS",
           "CALIBRAÇÃO",
-          "ESTOQUE - GRU",
           "RETORNANDO - GRU",
           "MANUTENÇÃO",
+          "ESTOQUE - GRU",
           "CÂMARA FRIA",
           "AGENTE",
           "Sem Mapeamento"
@@ -957,15 +957,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           90,
           154,
           170,
-          210,
+          209,
           332,
           689,
-          730,
           743,
           861,
+          875,
           1444,
           3560,
-          6459
+          6315
         ]
       },
       "ultimaAtualizacao": "18/12/2026 13:24"

@@ -1,6 +1,6 @@
 window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
   "fonte": "VTC STAGE (vtc_stage.documentos)",
-  "geradoEm": "21/12/2026 08:34:23",
+  "geradoEm": "21/12/2026 08:48:34",
   "summary": {
     "ARES": {
       "totalEstoque": null,
@@ -30,9 +30,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
     },
     "SENSOR VTC": {
       "totalEstoque": null,
-      "loggersTransito": 229,
-      "loggersEntregues": 6534,
-      "loggersRetornados": 2292,
+      "loggersTransito": 214,
+      "loggersEntregues": 6547,
+      "loggersRetornados": 2290,
       "registrosEntregas": 154032,
       "registrosEstoque": 0,
       "semStatus": 0,
@@ -69,9 +69,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
     },
     "ALL": {
       "totalEstoque": null,
-      "loggersTransito": 229,
-      "loggersEntregues": 6534,
-      "loggersRetornados": 2292,
+      "loggersTransito": 214,
+      "loggersEntregues": 6547,
+      "loggersRetornados": 2290,
       "registrosEntregas": 160969,
       "registrosEstoque": 0,
       "semStatus": 0,
@@ -110,11 +110,11 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           226,
           332,
           689,
-          742,
+          750,
           850,
           1002,
           1534,
-          3307,
+          3299,
           7077
         ]
       },
@@ -147,10 +147,10 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           544,
           689,
-          742,
+          750,
           869,
           1534,
-          3285,
+          3277,
           4079
         ]
       },
@@ -261,10 +261,10 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           623,
           689,
-          742,
+          750,
           1001,
           1534,
-          3303,
+          3295,
           4749
         ]
       },
@@ -297,10 +297,10 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           689,
           724,
-          742,
+          750,
           869,
           1534,
-          3289,
+          3281,
           4408
         ]
       },
@@ -333,10 +333,10 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           580,
           689,
-          742,
+          750,
           870,
           1534,
-          3285,
+          3277,
           4189
         ]
       },
@@ -369,10 +369,10 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           555,
           689,
-          742,
+          750,
           869,
           1534,
-          3285,
+          3277,
           5968
         ]
       },
@@ -538,11 +538,11 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           222,
           332,
           689,
-          742,
+          750,
           803,
           1001,
           1534,
-          3307,
+          3299,
           5078
         ]
       },
@@ -575,10 +575,10 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           659,
           689,
-          742,
+          750,
           1002,
           1534,
-          3303,
+          3295,
           4859
         ]
       },
@@ -611,10 +611,10 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           634,
           689,
-          742,
+          750,
           1001,
           1534,
-          3303,
+          3295,
           6638
         ]
       },
@@ -646,11 +646,11 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           226,
           332,
           689,
-          742,
+          750,
           760,
           870,
           1534,
-          3289,
+          3281,
           4518
         ]
       },
@@ -683,10 +683,10 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           689,
           735,
-          742,
+          750,
           869,
           1534,
-          3289,
+          3281,
           6297
         ]
       },
@@ -719,10 +719,10 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           591,
           689,
-          742,
+          750,
           870,
           1534,
-          3285,
+          3277,
           6078
         ]
       },
@@ -852,11 +852,11 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           226,
           332,
           689,
-          742,
+          750,
           839,
           1002,
           1534,
-          3307,
+          3299,
           5188
         ]
       },
@@ -888,11 +888,11 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           222,
           332,
           689,
-          742,
+          750,
           814,
           1001,
           1534,
-          3307,
+          3299,
           6967
         ]
       },
@@ -925,10 +925,10 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           332,
           670,
           689,
-          742,
+          750,
           1002,
           1534,
-          3303,
+          3295,
           6748
         ]
       },
@@ -960,11 +960,11 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           226,
           332,
           689,
-          742,
+          750,
           771,
           870,
           1534,
-          3289,
+          3281,
           6407
         ]
       },

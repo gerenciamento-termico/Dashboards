@@ -1,6 +1,6 @@
 window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
   "fonte": "VTC STAGE (vtc_stage.documentos)",
-  "geradoEm": "26/12/2026 00:06:30",
+  "geradoEm": "26/12/2026 00:18:32",
   "summary": {
     "ARES": {
       "totalEstoque": null,

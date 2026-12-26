@@ -1,5 +1,5 @@
 ﻿{
-    "gerado_em":  "2026-12-26T03:15:56",
+    "gerado_em":  "2026-12-26T03:29:10",
     "intervalo_min":  10,
     "paineis":  [
                     {
@@ -8,47 +8,47 @@
                     },
                     {
                         "arquivo":  "ESTOQUE_DATALOGGERS.html",
-                        "atualizado_em":  "2026-12-26T03:05:00"
+                        "atualizado_em":  "2026-12-26T03:17:24"
                     },
                     {
                         "arquivo":  "CONTROLE_ENTREGAS_20D.html",
-                        "atualizado_em":  "2026-12-26T03:05:40"
+                        "atualizado_em":  "2026-12-26T03:18:04"
                     },
                     {
                         "arquivo":  "REVERSA_DATALOGGERS.html",
-                        "atualizado_em":  "2026-12-26T03:08:44"
+                        "atualizado_em":  "2026-12-26T03:21:27"
                     },
                     {
                         "arquivo":  "REVERSA_FORTEX.html",
-                        "atualizado_em":  "2026-12-26T03:09:05"
+                        "atualizado_em":  "2026-12-26T03:21:51"
                     },
                     {
                         "arquivo":  "GESTAO_DISPOSITIVOS.html",
-                        "atualizado_em":  "2026-12-26T03:11:50"
+                        "atualizado_em":  "2026-12-26T03:25:06"
                     },
                     {
                         "arquivo":  "RASTREIO_CAIXAS_SEM_DATALOGGER.html",
-                        "atualizado_em":  "2026-12-26T03:12:14"
+                        "atualizado_em":  "2026-12-26T03:25:29"
                     },
                     {
                         "arquivo":  "INDICADOR_VTCBOX.html",
-                        "atualizado_em":  "2026-12-26T03:12:25"
+                        "atualizado_em":  "2026-12-26T03:25:44"
                     },
                     {
                         "arquivo":  "INDICADOR_CAIXA_VELHA_130L.html",
-                        "atualizado_em":  "2026-12-26T03:13:03"
+                        "atualizado_em":  "2026-12-26T03:26:17"
                     },
                     {
                         "arquivo":  "INDICADOR_CAIXA_33L.html",
-                        "atualizado_em":  "2026-12-26T03:13:24"
+                        "atualizado_em":  "2026-12-26T03:26:39"
                     },
                     {
                         "arquivo":  "INDICADOR_CAIXA_42L.html",
-                        "atualizado_em":  "2026-12-26T03:13:34"
+                        "atualizado_em":  "2026-12-26T03:26:49"
                     },
                     {
                         "arquivo":  "INDICADOR_CAIXAS_GERAL.html",
-                        "atualizado_em":  "2026-12-26T03:13:55"
+                        "atualizado_em":  "2026-12-26T03:27:10"
                     },
                     {
                         "arquivo":  "ENTREGAS_VS_SINCRONISMO.html",
@@ -60,7 +60,7 @@
                     },
                     {
                         "arquivo":  "RETIRADA_AEROPORTO.html",
-                        "atualizado_em":  "2026-12-26T03:11:31"
+                        "atualizado_em":  "2026-12-26T03:24:52"
                     }
                 ]
 }

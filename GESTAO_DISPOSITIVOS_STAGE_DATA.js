@@ -1,6 +1,6 @@
 window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
   "fonte": "VTC STAGE (vtc_stage.documentos)",
-  "geradoEm": "29/12/2026 18:36:57",
+  "geradoEm": "29/12/2026 18:48:37",
   "summary": {
     "ARES": {
       "totalEstoque": null,
@@ -31,15 +31,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
     "SENSOR VTC": {
       "totalEstoque": null,
       "loggersTransito": 857,
-      "loggersEntregues": 3642,
-      "loggersRetornados": 1476,
-      "registrosEntregas": 156552,
+      "loggersEntregues": 3606,
+      "loggersRetornados": 1443,
+      "registrosEntregas": 156553,
       "registrosEstoque": 0,
       "semStatus": 0,
       "semData": 0,
       "estoqueSemQuantidade": 0,
       "ultimaAtualizacao": "29/12/2026 17:04:48",
-      "totalRegistros": 156552
+      "totalRegistros": 156553
     },
     "SHIELD": {
       "totalEstoque": null,
@@ -70,15 +70,15 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
     "ALL": {
       "totalEstoque": null,
       "loggersTransito": 857,
-      "loggersEntregues": 3642,
-      "loggersRetornados": 1476,
-      "registrosEntregas": 163489,
+      "loggersEntregues": 3606,
+      "loggersRetornados": 1443,
+      "registrosEntregas": 163490,
       "registrosEstoque": 0,
       "semStatus": 0,
       "semData": 0,
       "estoqueSemQuantidade": 0,
       "ultimaAtualizacao": "29/12/2026 17:04:48",
-      "totalRegistros": 163489
+      "totalRegistros": 163490
     }
   },
   "fonteRetorno": "dtbPortal public.tbddataloggerhistoricos + vwtipos + tbdcaddataloggerdestinos + tbdcaddataloggerfinalidades + tbdcaddataloggers",

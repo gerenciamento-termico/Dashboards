@@ -1,6 +1,6 @@
 window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
   "fonte": "VTC STAGE (vtc_stage.documentos)",
-  "geradoEm": "29/12/2026 08:49:07",
+  "geradoEm": "29/12/2026 09:01:47",
   "summary": {
     "ARES": {
       "totalEstoque": null,
@@ -32,7 +32,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
       "totalEstoque": null,
       "loggersTransito": 1408,
       "loggersEntregues": 3820,
-      "loggersRetornados": 1980,
+      "loggersRetornados": 1987,
       "registrosEntregas": 156478,
       "registrosEstoque": 0,
       "semStatus": 0,
@@ -71,7 +71,7 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
       "totalEstoque": null,
       "loggersTransito": 1408,
       "loggersEntregues": 3820,
-      "loggersRetornados": 1980,
+      "loggersRetornados": 1987,
       "registrosEntregas": 163415,
       "registrosEstoque": 0,
       "semStatus": 0,
@@ -113,9 +113,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           1008,
           1049,
-          1741,
+          1788,
           3771,
-          6526
+          6479
         ]
       },
       "ultimaAtualizacao": "29/12/2026 10:03"
@@ -149,8 +149,8 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           907,
           1008,
-          1502,
-          3533,
+          1549,
+          3486,
           3691
         ]
       },
@@ -265,9 +265,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           1008,
           1048,
-          1514,
+          1561,
           3767,
-          4198
+          4151
         ]
       },
       "ultimaAtualizacao": "29/12/2026 10:03"
@@ -301,9 +301,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           907,
           1008,
-          1682,
+          1729,
           3695,
-          3862
+          3815
         ]
       },
       "ultimaAtualizacao": "29/12/2026 10:03"
@@ -337,8 +337,8 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           908,
           1008,
-          1538,
-          3643,
+          1585,
+          3596,
           3691
         ]
       },
@@ -373,9 +373,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           907,
           1008,
-          1513,
+          1560,
           3691,
-          5422
+          5375
         ]
       },
       "ultimaAtualizacao": "29/12/2026 10:03"
@@ -547,9 +547,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           1008,
           1048,
-          1694,
+          1741,
           3771,
-          4527
+          4480
         ]
       },
       "ultimaAtualizacao": "29/12/2026 10:03"
@@ -583,9 +583,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           1008,
           1049,
-          1550,
+          1597,
           3767,
-          4308
+          4261
         ]
       },
       "ultimaAtualizacao": "29/12/2026 10:03"
@@ -619,9 +619,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           1008,
           1048,
-          1525,
+          1572,
           3767,
-          6087
+          6040
         ]
       },
       "ultimaAtualizacao": "29/12/2026 10:03"
@@ -655,9 +655,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           908,
           1008,
-          1718,
+          1765,
           3695,
-          3972
+          3925
         ]
       },
       "ultimaAtualizacao": "29/12/2026 10:03"
@@ -691,9 +691,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           907,
           1008,
-          1693,
+          1740,
           3695,
-          5751
+          5704
         ]
       },
       "ultimaAtualizacao": "29/12/2026 10:03"
@@ -727,9 +727,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           908,
           1008,
-          1549,
+          1596,
           3691,
-          5532
+          5485
         ]
       },
       "ultimaAtualizacao": "29/12/2026 10:03"
@@ -863,9 +863,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           1008,
           1049,
-          1730,
+          1777,
           3771,
-          4637
+          4590
         ]
       },
       "ultimaAtualizacao": "29/12/2026 10:03"
@@ -899,9 +899,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           1008,
           1048,
-          1705,
+          1752,
           3771,
-          6416
+          6369
         ]
       },
       "ultimaAtualizacao": "29/12/2026 10:03"
@@ -935,9 +935,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           1008,
           1049,
-          1561,
+          1608,
           3767,
-          6197
+          6150
         ]
       },
       "ultimaAtualizacao": "29/12/2026 10:03"
@@ -971,9 +971,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           908,
           1008,
-          1729,
+          1776,
           3695,
-          5861
+          5814
         ]
       },
       "ultimaAtualizacao": "29/12/2026 10:03"

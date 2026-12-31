@@ -1,6 +1,6 @@
 window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
   "fonte": "VTC STAGE (vtc_stage.documentos)",
-  "geradoEm": "30/12/2026 22:49:18",
+  "geradoEm": "30/12/2026 23:00:24",
   "summary": {
     "ARES": {
       "totalEstoque": null,
@@ -30,16 +30,16 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
     },
     "SENSOR VTC": {
       "totalEstoque": null,
-      "loggersTransito": 302,
+      "loggersTransito": 303,
       "loggersEntregues": 3559,
       "loggersRetornados": 1039,
-      "registrosEntregas": 156659,
+      "registrosEntregas": 156671,
       "registrosEstoque": 0,
       "semStatus": 0,
       "semData": 0,
       "estoqueSemQuantidade": 0,
       "ultimaAtualizacao": "30/12/2026 18:34:48",
-      "totalRegistros": 156659
+      "totalRegistros": 156671
     },
     "SHIELD": {
       "totalEstoque": null,
@@ -69,25 +69,25 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
     },
     "ALL": {
       "totalEstoque": null,
-      "loggersTransito": 302,
+      "loggersTransito": 303,
       "loggersEntregues": 3559,
       "loggersRetornados": 1039,
-      "registrosEntregas": 163596,
+      "registrosEntregas": 163608,
       "registrosEstoque": 0,
       "semStatus": 0,
       "semData": 0,
       "estoqueSemQuantidade": 0,
       "ultimaAtualizacao": "30/12/2026 18:34:48",
-      "totalRegistros": 163596
+      "totalRegistros": 163608
     }
   },
   "fonteRetorno": "dtbPortal public.tbddataloggerhistoricos + vwtipos + tbdcaddataloggerdestinos + tbdcaddataloggerfinalidades + tbdcaddataloggers",
   "operacionalEstoqueFonte": "ESTOQUE_DATALOGGERS.html :: const STATES",
   "operacionalEstoque": {
     "ALL": {
-      "aptoUso": 27,
+      "aptoUso": 18,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -113,17 +113,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           1042,
           1068,
-          1906,
+          1915,
           3271,
           6811
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES": {
-      "aptoUso": 22,
+      "aptoUso": 13,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -149,12 +149,12 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           803,
           926,
-          1906,
+          1915,
           3229,
           3781
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES COM SONDA": {
       "aptoUso": 5,
@@ -237,9 +237,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
       "ultimaAtualizacao": "09/12/2026 13:19"
     },
     "ARES|ARES COM SONDA": {
-      "aptoUso": 27,
+      "aptoUso": 18,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -265,17 +265,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           815,
           1067,
-          1906,
+          1915,
           3267,
           4484
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES|SENSOR VTC": {
-      "aptoUso": 22,
+      "aptoUso": 13,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -301,17 +301,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           926,
           983,
-          1906,
+          1915,
           3233,
           4109
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES|SHIELD": {
-      "aptoUso": 22,
+      "aptoUso": 13,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -337,17 +337,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           839,
           927,
-          1906,
+          1915,
           3229,
           3891
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES|SYOS": {
-      "aptoUso": 22,
+      "aptoUso": 13,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -373,12 +373,12 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           814,
           926,
-          1906,
+          1915,
           3229,
           5670
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES COM SONDA|SENSOR VTC": {
       "aptoUso": 5,
@@ -519,9 +519,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
       "ultimaAtualizacao": "18/12/2026 09:25"
     },
     "ARES|ARES COM SONDA|SENSOR VTC": {
-      "aptoUso": 27,
+      "aptoUso": 18,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -547,17 +547,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           995,
           1067,
-          1906,
+          1915,
           3271,
           4812
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES|ARES COM SONDA|SHIELD": {
-      "aptoUso": 27,
+      "aptoUso": 18,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -583,17 +583,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           851,
           1068,
-          1906,
+          1915,
           3267,
           4594
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES|ARES COM SONDA|SYOS": {
-      "aptoUso": 27,
+      "aptoUso": 18,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -619,17 +619,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           826,
           1067,
-          1906,
+          1915,
           3267,
           6373
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES|SENSOR VTC|SHIELD": {
-      "aptoUso": 22,
+      "aptoUso": 13,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -655,17 +655,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           927,
           1019,
-          1906,
+          1915,
           3233,
           4219
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES|SENSOR VTC|SYOS": {
-      "aptoUso": 22,
+      "aptoUso": 13,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -691,17 +691,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           926,
           994,
-          1906,
+          1915,
           3233,
           5998
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES|SHIELD|SYOS": {
-      "aptoUso": 22,
+      "aptoUso": 13,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -727,12 +727,12 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           850,
           927,
-          1906,
+          1915,
           3229,
           5780
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES COM SONDA|SENSOR VTC|SHIELD": {
       "aptoUso": 5,
@@ -835,9 +835,9 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
       "ultimaAtualizacao": "18/12/2026 09:25"
     },
     "ARES|ARES COM SONDA|SENSOR VTC|SHIELD": {
-      "aptoUso": 27,
+      "aptoUso": 18,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -863,17 +863,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           1031,
           1068,
-          1906,
+          1915,
           3271,
           4922
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES|ARES COM SONDA|SENSOR VTC|SYOS": {
-      "aptoUso": 27,
+      "aptoUso": 18,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -899,17 +899,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           1006,
           1067,
-          1906,
+          1915,
           3271,
           6701
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES|ARES COM SONDA|SHIELD|SYOS": {
-      "aptoUso": 27,
+      "aptoUso": 18,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -935,17 +935,17 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           862,
           1068,
-          1906,
+          1915,
           3267,
           6483
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES|SENSOR VTC|SHIELD|SYOS": {
-      "aptoUso": 22,
+      "aptoUso": 13,
       "aguardandoRecebimento": 301,
-      "embAguardandoExpedicao": 1047,
+      "embAguardandoExpedicao": 1056,
       "status": {
         "labels": [
           "RETORNANDO - GRU",
@@ -971,12 +971,12 @@ window.GESTAO_DISPOSITIVOS_STAGE_DATA = {
           689,
           927,
           1030,
-          1906,
+          1915,
           3233,
           6108
         ]
       },
-      "ultimaAtualizacao": "30/12/2026 22:43"
+      "ultimaAtualizacao": "30/12/2026 22:53"
     },
     "ARES COM SONDA|SENSOR VTC|SHIELD|SYOS": {
       "aptoUso": 5,
